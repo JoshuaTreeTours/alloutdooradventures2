@@ -155,6 +155,19 @@ describe("tour product/trip schema safety", () => {
     );
   });
 
+  it.each(["tour-1", "x".repeat(50), "x".repeat(51), "", "   "])("guards Product SKU length for %s", (id) => {
+    const product = buildTourProductStructuredData({
+      tour: { ...baseTour, id },
+      detailUrl: "https://www.alloutdooradventures.com/tours/california/san-diego/tour-1",
+    });
+    if (id.trim() && id.length <= 50) {
+      expect(product).toHaveProperty("sku", id);
+    } else {
+      expect(product).not.toHaveProperty("sku");
+    }
+    expect(product["@id"]).toBe(buildTourProductNodeId(id));
+  });
+
   it("builds stable product node IDs from tour IDs", () => {
     expect(buildTourProductNodeId("2335P1")).toBe(
       "https://www.alloutdooradventures.com/#p2335P1"
