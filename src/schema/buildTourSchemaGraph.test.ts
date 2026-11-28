@@ -261,3 +261,29 @@ describe("international legacy tour guide breadcrumbs", () => {
     expect(names.join(" ")).not.toContain("Guide not found");
   });
 });
+
+describe("merchant offer integrity", () => {
+  it.each([undefined, null, "", " ", 0, -1, NaN, Infinity])("omits incomplete offers for %s", price => {
+    const graph = buildTourSchemaGraph({
+      ...baseArgs, offers: { ...baseArgs.offers, price },
+    })["@graph"] as Array<Record<string, unknown>>;
+    for (const node of graph.filter(node => ["Product", "TouristTrip"].includes(String(node["@type"])))) {
+      expect(node).not.toHaveProperty("offers");
+    }
+  });
+
+  it("preserves priced offers and emits a valid Brand", () => {
+    const product = buildTourSchemaGraph(baseArgs)["@graph"].find((node: Record<string, unknown>) => node["@type"] === "Product");
+    expect(product.offers).toMatchObject({ price: "199.00", priceCurrency: "USD" });
+    expect(product.brand).toMatchObject({ "@type": "Brand", name: "All Outdoor Adventures" });
+    expect(product["@id"]).toBe(baseArgs.product.id);
+  });
+
+  it("corrects the legacy German region fallback", () => {
+    const graph = buildTourSchemaGraph({
+      ...baseArgs, place: { city: "Bad Bellingen", region: "Baden-Württemberg", countryCode: "US" },
+      offers: { ...baseArgs.offers, price: undefined },
+    })["@graph"];
+    expect(graph.find((node: Record<string, unknown>) => node["@type"] === "Place").address.addressCountry).toBe("DE");
+  });
+});
