@@ -299,6 +299,9 @@ export function buildTourSchemaGraph(args: {
           priceValidUntil: getPriceValidUntil(),
         } : undefined;
 
+  // Only publish Product markup when this generator has a valid offer.
+  // Unpriced tours remain discoverable as TouristTrip without dangling references.
+  const mainEntityId = offerNode ? args.product.id : args.trip.id;
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -310,8 +313,8 @@ export function buildTourSchemaGraph(args: {
         description: args.pageDescription,
         isPartOf: { "@id": args.brandOrgIds.websiteId },
         publisher: { "@id": args.brandOrgIds.orgId },
-        about: { "@id": args.product.id },
-        mainEntity: { "@id": args.product.id },
+        about: { "@id": mainEntityId },
+        mainEntity: { "@id": mainEntityId },
         ...(webHero
           ? {
               primaryImageOfPage: {
@@ -324,7 +327,7 @@ export function buildTourSchemaGraph(args: {
           : {}),
       },
       placeNode,
-      {
+      ...(offerNode ? [{
         "@type": "Product",
         "@id": args.product.id,
         url: args.url,
@@ -342,7 +345,7 @@ export function buildTourSchemaGraph(args: {
           "@type": "WebPage",
           "@id": `${args.url}#webpage`,
         },
-      },
+      }] : []),
       {
         "@type": "TouristTrip",
         "@id": args.trip.id,
