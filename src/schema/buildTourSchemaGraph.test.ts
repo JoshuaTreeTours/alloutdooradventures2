@@ -287,3 +287,24 @@ describe("merchant offer integrity", () => {
     expect(graph.find((node: Record<string, unknown>) => node["@type"] === "Place").address.addressCountry).toBe("DE");
   });
 });
+
+ describe("Product snippet eligibility", () => {
+  it.each([undefined, null, "", 0, -1, NaN, Infinity])("retains trip without Product for price %s", price => {
+    const graph = buildTourSchemaGraph({...baseArgs, offers: {...baseArgs.offers, price}})["@graph"];
+    expect(graph.some((node: Record<string, unknown>) => node["@type"] === "Product")).toBe(false);
+    const page = graph.find((node: Record<string, unknown>) => node["@type"] === "WebPage");
+    expect(page.about).toEqual({"@id": baseArgs.trip.id});
+    expect(page.mainEntity).toEqual({"@id": baseArgs.trip.id});
+    expect(graph.find((node: Record<string, unknown>) => node["@type"] === "TouristTrip")["@id"]).toBe(baseArgs.trip.id);
+  });
+  it("retains priced Product identity and booking URL", () => {
+    const graph = buildTourSchemaGraph(baseArgs)["@graph"];
+    const product = graph.find((node: Record<string, unknown>) => node["@type"] === "Product");
+    expect(product["@id"]).toBe(baseArgs.product.id);
+    expect(product.offers.url).toBe(baseArgs.offers.url);
+  });
+  it("retains valid aggregate offers without single price", () => {
+    const graph = buildTourSchemaGraph({...baseArgs, offers: {...baseArgs.offers, price: undefined, lowPrice: 100, highPrice: 200}})["@graph"];
+    expect(graph.find((node: Record<string, unknown>) => node["@type"] === "Product").offers["@type"]).toBe("AggregateOffer");
+  });
+});
