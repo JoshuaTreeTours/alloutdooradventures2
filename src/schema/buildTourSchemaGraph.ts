@@ -3,6 +3,7 @@ import {
   getPriceValidUntil,
 } from "../utils/structuredData";
 import { cleanImageUrls, toSchemaImageValue } from "../utils/cleanImageUrls";
+import { SITE_BRAND_NAME } from "../utils/site";
 import { resolveUsState } from "../utils/geo/usStates";
 import type { TourRewriteV3_1 } from "../utils/fh/transformToAOAContent";
 import { resolveInternationalGuideBreadcrumb } from "../utils/guides/internationalGuideBreadcrumbs";
@@ -221,8 +222,10 @@ export function buildTourSchemaGraph(args: {
 
   const hasGeo =
     typeof args.place?.lat === "number" && typeof args.place?.lng === "number";
+  const countryCode = args.place?.region?.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() === "baden-wurttemberg"
+    ? "DE" : args.place?.countryCode;
   const normalizedUsState =
-    args.place?.countryCode === "US"
+    countryCode === "US"
       ? resolveUsState(args.place?.region)
       : null;
   const regionName = normalizedUsState?.name ?? args.place?.region ?? null;
@@ -236,8 +239,8 @@ export function buildTourSchemaGraph(args: {
       "@type": "PostalAddress",
       ...(args.place?.city ? { addressLocality: args.place.city } : {}),
       ...(regionValue ? { addressRegion: regionValue } : {}),
-      ...(args.place?.countryCode
-        ? { addressCountry: args.place.countryCode }
+      ...(countryCode
+        ? { addressCountry: countryCode }
         : {}),
     },
     ...(normalizedUsState
@@ -270,8 +273,10 @@ export function buildTourSchemaGraph(args: {
       ? null
       : Number(args.offers.highPrice);
 
-  const offerNode: Record<string, unknown> =
-    Number.isFinite(lowPrice) && Number.isFinite(highPrice)
+  const validPrice = (value: unknown) => (typeof value === "number" || (typeof value === "string" && value.trim() !== "")) && Number.isFinite(Number(value)) && Number(value) > 0;
+  const validCurrency = /^[A-Z]{3}$/.test(args.offers.priceCurrency);
+  const offerNode: Record<string, unknown> | undefined =
+    validCurrency && validPrice(lowPrice) && validPrice(highPrice) && Number(lowPrice) <= Number(highPrice)
       ? {
           "@type": "AggregateOffer",
           url: args.offers.url,
@@ -283,7 +288,7 @@ export function buildTourSchemaGraph(args: {
             ? { offerCount: args.offers.offerCount }
             : {}),
         }
-      : {
+      : validCurrency && validPrice(args.offers.price) ? {
           "@type": "Offer",
           url: args.offers.url,
           availability: offerAvailability,
@@ -292,7 +297,7 @@ export function buildTourSchemaGraph(args: {
             : {}),
           priceCurrency: args.offers.priceCurrency,
           priceValidUntil: getPriceValidUntil(),
-        };
+        } : undefined;
 
   return {
     "@context": "https://schema.org",
@@ -329,10 +334,10 @@ export function buildTourSchemaGraph(args: {
           ? { image: toSchemaImageValue(imageList) }
           : {}),
         ...(args.product.category ? { category: args.product.category } : {}),
-        brand: { "@id": args.brandOrgIds.brandId },
+        brand: { "@type": "Brand", name: SITE_BRAND_NAME },
         seller: { "@id": args.brandOrgIds.orgId },
         provider: { "@id": args.brandOrgIds.orgId },
-        offers: offerNode,
+        ...(offerNode ? { offers: offerNode } : {}),
         mainEntityOfPage: {
           "@type": "WebPage",
           "@id": `${args.url}#webpage`,
@@ -406,7 +411,7 @@ export function buildTourSchemaGraph(args: {
               },
             }
           : {}),
-        offers: offerNode,
+        ...(offerNode ? { offers: offerNode } : {}),
       },
     ],
   };
