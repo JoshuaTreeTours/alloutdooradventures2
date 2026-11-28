@@ -614,7 +614,9 @@ export const buildTourProductStructuredData = ({
     ...(toSchemaImageValue(schemaImages)
       ? { image: toSchemaImageValue(schemaImages) }
       : {}),
-    sku: tour.id,
+    ...(tour.id.trim().length > 0 && tour.id.length <= 50
+      ? { sku: tour.id }
+      : {}),
     brand: { "@id": SITE_BRAND_ID },
     seller: { "@id": SITE_ORGANIZATION_ID },
     provider: { "@id": SITE_BRAND_ID },
