@@ -88,7 +88,6 @@ export default function Footer() {
           </div>
           <div className="mt-4 flex flex-col gap-2 md:mt-0 md:items-end">
             <Link href="/contact"><a className="inline-flex items-center justify-center rounded-full bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.3em] text-[#2f4a2f]">Contact us for a Custom Tour</a></Link>
-            <a href="tel:+18553148687" aria-label={`Call ${SITE_BRAND_NAME} at 855-314-TOUR`} className="sr-only text-sm font-semibold text-white md:not-sr-only">855-314-TOUR</a>
           </div>
         </div>
       </div>
