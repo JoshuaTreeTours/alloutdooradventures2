@@ -98,11 +98,7 @@ export default function RefundPolicy() {
                       support@alloutdooradventures.com
                     </a>
                   </p>
-                  <p>
-                    <a href="tel:+18553148687" className="font-medium text-[#2f4a2f] underline">
-                      (855) 314-8687
-                    </a>
-                  </p>
+                  <p>For Viator bookings, contact Viator customer support using the details on your booking confirmation. For other bookings, use the operator or booking-platform contact details on your confirmation.</p>
                   <p>Support inquiries are typically answered within 1 business day.</p>
                 </div>
               </div>

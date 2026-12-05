@@ -44,7 +44,7 @@ export const PRICING_RELIABLE_DEFAULT = false;
 export const SITE_CUSTOMER_SUPPORT_CONTACT_POINT = [
   {
     "@type": "ContactPoint",
-    telephone: "+1-855-314-8687",
+    email: "support@alloutdooradventures.com",
     contactType: "customer support",
     areaServed: "US",
     availableLanguage: "English",
@@ -237,7 +237,7 @@ export const getSiteStructuredDataNodes = ({
       url: SITE_URL,
       logo: logoUrl,
       ...organizationImageFields,
-      telephone: "+1-855-314-8687",
+      email: "support@alloutdooradventures.com",
       contactPoint: SITE_CUSTOMER_SUPPORT_CONTACT_POINT,
       sameAs: [
         "https://www.facebook.com/alloutdooradventuresonline/",
@@ -252,7 +252,7 @@ export const getSiteStructuredDataNodes = ({
       url: SITE_URL,
       logo: logoUrl,
       ...organizationImageFields,
-      telephone: "+1-855-314-8687",
+      email: "support@alloutdooradventures.com",
       contactPoint: SITE_CUSTOMER_SUPPORT_CONTACT_POINT,
       sameAs: [
         "https://www.facebook.com/alloutdooradventuresonline/",

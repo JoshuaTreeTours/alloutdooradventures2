@@ -52,17 +52,19 @@ describe("global structured data graph", () => {
       name: "Outdoor Adventures, Inc.",
       url: "https://www.alloutdooradventures.com",
       logo: "https://www.alloutdooradventures.com/images/Outdoor-Adventures-Logo-Transparent.png",
-      telephone: "+1-855-314-8687",
+      email: "support@alloutdooradventures.com",
       address: SITE_POSTAL_ADDRESS,
     });
 
+    expect(nodes[0]).not.toHaveProperty("telephone");
+    expect(nodes[1]).not.toHaveProperty("telephone");
     expect(nodes[1]).toMatchObject({
       "@type": ["Organization", "TravelAgency"],
       "@id": SITE_BRAND_ID,
       name: "All Outdoor Adventures",
       url: "https://www.alloutdooradventures.com",
       logo: "https://www.alloutdooradventures.com/images/Outdoor-Adventures-Logo-Transparent.png",
-      telephone: "+1-855-314-8687",
+      email: "support@alloutdooradventures.com",
       parentOrganization: { "@id": SITE_ORGANIZATION_ID },
       address: SITE_POSTAL_ADDRESS,
       areaServed: [{ "@type": "GeoShape", name: "Worldwide" }],
