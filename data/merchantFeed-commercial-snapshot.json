@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:41:16.241Z",
+  "generatedAt": "2026-12-22T14:38:40.862Z",
   "source": "merchant feed generation using shared Engine6 commercial resolver snapshot",
   "rows": [
     {
@@ -13,8 +13,8 @@
       "productCode": "163975P1",
       "price": "37 USD",
       "averageRating": "4.6",
-      "ratingCount": "944",
-      "reviewCount": "944"
+      "ratingCount": "945",
+      "reviewCount": "945"
     },
     {
       "productCode": "447486P8",
@@ -34,8 +34,8 @@
       "productCode": "117409P1",
       "price": "239 USD",
       "averageRating": "4.8",
-      "ratingCount": "261",
-      "reviewCount": "261"
+      "ratingCount": "262",
+      "reviewCount": "262"
     },
     {
       "productCode": "331438P1",
@@ -97,8 +97,8 @@
       "productCode": "5516ST5",
       "price": "129 USD",
       "averageRating": "4.3",
-      "ratingCount": "5967",
-      "reviewCount": "5967"
+      "ratingCount": "5969",
+      "reviewCount": "5969"
     },
     {
       "productCode": "13920P12",
@@ -111,8 +111,8 @@
       "productCode": "470339P1",
       "price": "49 USD",
       "averageRating": "4.9",
-      "ratingCount": "926",
-      "reviewCount": "926"
+      "ratingCount": "929",
+      "reviewCount": "929"
     },
     {
       "productCode": "398496P5",
@@ -146,29 +146,29 @@
       "productCode": "3533P14",
       "price": "149 USD",
       "averageRating": "4.9",
-      "ratingCount": "277",
-      "reviewCount": "277"
+      "ratingCount": "278",
+      "reviewCount": "278"
     },
     {
       "productCode": "32779P2",
       "price": "53 USD",
       "averageRating": "4.4",
-      "ratingCount": "630",
-      "reviewCount": "630"
+      "ratingCount": "633",
+      "reviewCount": "633"
     },
     {
       "productCode": "60136P1",
       "price": "149 USD",
       "averageRating": "4.8",
-      "ratingCount": "2561",
-      "reviewCount": "2561"
+      "ratingCount": "2568",
+      "reviewCount": "2568"
     },
     {
       "productCode": "26719P8",
       "price": "109 USD",
       "averageRating": "4.9",
-      "ratingCount": "5469",
-      "reviewCount": "5469"
+      "ratingCount": "5472",
+      "reviewCount": "5472"
     },
     {
       "productCode": "354611P1",
@@ -195,8 +195,8 @@
       "productCode": "152424P1",
       "price": "99 USD",
       "averageRating": "4.7",
-      "ratingCount": "1129",
-      "reviewCount": "1129"
+      "ratingCount": "1133",
+      "reviewCount": "1133"
     },
     {
       "productCode": "6007GGB",
@@ -209,8 +209,8 @@
       "productCode": "2630SUN",
       "price": "58 USD",
       "averageRating": "4.5",
-      "ratingCount": "2196",
-      "reviewCount": "2196"
+      "ratingCount": "2198",
+      "reviewCount": "2198"
     },
     {
       "productCode": "6007P5",
@@ -230,8 +230,8 @@
       "productCode": "23068P2",
       "price": "85 USD",
       "averageRating": "4.9",
-      "ratingCount": "3222",
-      "reviewCount": "3222"
+      "ratingCount": "3225",
+      "reviewCount": "3225"
     },
     {
       "productCode": "415653P2",
@@ -244,22 +244,22 @@
       "productCode": "72999P3",
       "price": "129 USD",
       "averageRating": "5.0",
-      "ratingCount": "959",
-      "reviewCount": "959"
+      "ratingCount": "960",
+      "reviewCount": "960"
     },
     {
       "productCode": "2660SFOWIN",
       "price": "156.75 USD",
       "averageRating": "4.3",
-      "ratingCount": "4647",
-      "reviewCount": "4647"
+      "ratingCount": "4650",
+      "reviewCount": "4650"
     },
     {
       "productCode": "304471P122",
       "price": "76.49 USD",
       "averageRating": "3.7",
-      "ratingCount": "170",
-      "reviewCount": "170"
+      "ratingCount": "171",
+      "reviewCount": "171"
     },
     {
       "productCode": "333016P3",
@@ -286,15 +286,15 @@
       "productCode": "15131P4",
       "price": "285 USD",
       "averageRating": "4.9",
-      "ratingCount": "58",
-      "reviewCount": "58"
+      "ratingCount": "59",
+      "reviewCount": "59"
     },
     {
       "productCode": "148509P1",
       "price": "76 USD",
       "averageRating": "4.6",
-      "ratingCount": "5759",
-      "reviewCount": "5759"
+      "ratingCount": "5768",
+      "reviewCount": "5768"
     },
     {
       "productCode": "106439P1",
@@ -314,15 +314,15 @@
       "productCode": "47235P1",
       "price": "149 USD",
       "averageRating": "4.9",
-      "ratingCount": "6814",
-      "reviewCount": "6814"
+      "ratingCount": "6823",
+      "reviewCount": "6823"
     },
     {
       "productCode": "2030UNIENTRY",
       "price": "109 USD",
       "averageRating": "4.0",
-      "ratingCount": "1690",
-      "reviewCount": "1690"
+      "ratingCount": "1691",
+      "reviewCount": "1691"
     },
     {
       "productCode": "5096P30",
@@ -335,8 +335,8 @@
       "productCode": "67760P2",
       "price": "95 USD",
       "averageRating": "4.9",
-      "ratingCount": "2962",
-      "reviewCount": "2962"
+      "ratingCount": "2966",
+      "reviewCount": "2966"
     },
     {
       "productCode": "70058P145",
@@ -349,15 +349,15 @@
       "productCode": "32779P6",
       "price": "90.25 USD",
       "averageRating": "4.3",
-      "ratingCount": "533",
-      "reviewCount": "533"
+      "ratingCount": "534",
+      "reviewCount": "534"
     },
     {
       "productCode": "5569HIKE",
       "price": "34 USD",
       "averageRating": "4.9",
-      "ratingCount": "1050",
-      "reviewCount": "1050"
+      "ratingCount": "1051",
+      "reviewCount": "1051"
     },
     {
       "productCode": "6029_4DAYPARK",
@@ -412,8 +412,8 @@
       "productCode": "7081NYCDAY",
       "price": "99 USD",
       "averageRating": "4.8",
-      "ratingCount": "13998",
-      "reviewCount": "13998"
+      "ratingCount": "14005",
+      "reviewCount": "14005"
     },
     {
       "productCode": "62527P11",
@@ -426,8 +426,8 @@
       "productCode": "5250LIBERTYELLIS",
       "price": "79 USD",
       "averageRating": "4.8",
-      "ratingCount": "15187",
-      "reviewCount": "15187"
+      "ratingCount": "15214",
+      "reviewCount": "15214"
     },
     {
       "productCode": "5614063P8",
@@ -440,15 +440,15 @@
       "productCode": "3857PHI",
       "price": "169 USD",
       "averageRating": "4.2",
-      "ratingCount": "838",
-      "reviewCount": "838"
+      "ratingCount": "840",
+      "reviewCount": "840"
     },
     {
       "productCode": "43656P1",
       "price": "290 USD",
       "averageRating": "5.0",
-      "ratingCount": "982",
-      "reviewCount": "982"
+      "ratingCount": "984",
+      "reviewCount": "984"
     },
     {
       "productCode": "5024MANSKY",
@@ -482,8 +482,8 @@
       "productCode": "15200P6",
       "price": "60 USD",
       "averageRating": "4.8",
-      "ratingCount": "1404",
-      "reviewCount": "1404"
+      "ratingCount": "1410",
+      "reviewCount": "1410"
     },
     {
       "productCode": "3780P45",
@@ -503,15 +503,15 @@
       "productCode": "6953SWAMPTRANS",
       "price": "70.12 USD",
       "averageRating": "4.9",
-      "ratingCount": "7216",
-      "reviewCount": "7216"
+      "ratingCount": "7224",
+      "reviewCount": "7224"
     },
     {
       "productCode": "15200P2",
       "price": "90 USD",
       "averageRating": "4.9",
-      "ratingCount": "2150",
-      "reviewCount": "2150"
+      "ratingCount": "2151",
+      "reviewCount": "2151"
     },
     {
       "productCode": "273720P1",
@@ -538,8 +538,8 @@
       "productCode": "122012P17",
       "price": "60 USD",
       "averageRating": "4.9",
-      "ratingCount": "3336",
-      "reviewCount": "3336"
+      "ratingCount": "3392",
+      "reviewCount": "3392"
     },
     {
       "productCode": "474891P3",
@@ -559,8 +559,8 @@
       "productCode": "428219P6",
       "price": "89 USD",
       "averageRating": "5.0",
-      "ratingCount": "521",
-      "reviewCount": "521"
+      "ratingCount": "527",
+      "reviewCount": "527"
     },
     {
       "productCode": "77348P8",
@@ -594,8 +594,8 @@
       "productCode": "2335P1",
       "price": "175 USD",
       "averageRating": "4.8",
-      "ratingCount": "133",
-      "reviewCount": "133"
+      "ratingCount": "134",
+      "reviewCount": "134"
     },
     {
       "productCode": "5584233P1",
@@ -636,8 +636,8 @@
       "productCode": "69764P1",
       "price": "68 USD",
       "averageRating": "4.6",
-      "ratingCount": "1780",
-      "reviewCount": "1780"
+      "ratingCount": "1782",
+      "reviewCount": "1782"
     },
     {
       "productCode": "18125P5",
@@ -657,8 +657,8 @@
       "productCode": "424070P1",
       "price": "99 USD",
       "averageRating": "4.6",
-      "ratingCount": "240",
-      "reviewCount": "240"
+      "ratingCount": "241",
+      "reviewCount": "241"
     },
     {
       "productCode": "388361P1",
@@ -678,8 +678,8 @@
       "productCode": "28758P1",
       "price": "73 USD",
       "averageRating": "4.7",
-      "ratingCount": "597",
-      "reviewCount": "597"
+      "ratingCount": "598",
+      "reviewCount": "598"
     },
     {
       "productCode": "327321P1",
@@ -692,8 +692,8 @@
       "productCode": "6740P7",
       "price": "179 USD",
       "averageRating": "4.7",
-      "ratingCount": "627",
-      "reviewCount": "627"
+      "ratingCount": "630",
+      "reviewCount": "630"
     },
     {
       "productCode": "237571P2",
@@ -706,8 +706,8 @@
       "productCode": "335698P7",
       "price": "99 USD",
       "averageRating": "4.9",
-      "ratingCount": "201",
-      "reviewCount": "201"
+      "ratingCount": "202",
+      "reviewCount": "202"
     },
     {
       "productCode": "335698P13",
@@ -727,8 +727,8 @@
       "productCode": "3351P15",
       "price": "149 USD",
       "averageRating": "5.0",
-      "ratingCount": "234",
-      "reviewCount": "234"
+      "ratingCount": "236",
+      "reviewCount": "236"
     },
     {
       "productCode": "383300P6",
@@ -769,8 +769,8 @@
       "productCode": "57834P1",
       "price": "29.99 USD",
       "averageRating": "4.7",
-      "ratingCount": "2370",
-      "reviewCount": "2370"
+      "ratingCount": "2377",
+      "reviewCount": "2377"
     },
     {
       "productCode": "89173P10",
@@ -783,8 +783,8 @@
       "productCode": "5503P10",
       "price": "99 USD",
       "averageRating": "4.2",
-      "ratingCount": "517",
-      "reviewCount": "517"
+      "ratingCount": "518",
+      "reviewCount": "518"
     },
     {
       "productCode": "231628P7",
@@ -804,15 +804,15 @@
       "productCode": "8836P2",
       "price": "25 USD",
       "averageRating": "4.8",
-      "ratingCount": "1684",
-      "reviewCount": "1684"
+      "ratingCount": "1691",
+      "reviewCount": "1691"
     },
     {
       "productCode": "10150P16",
       "price": "99 USD",
       "averageRating": "4.8",
-      "ratingCount": "107",
-      "reviewCount": "107"
+      "ratingCount": "109",
+      "reviewCount": "109"
     },
     {
       "productCode": "7943P1",
@@ -866,9 +866,9 @@
     {
       "productCode": "3885GRINDEL_ZUR",
       "price": "161.21 USD",
-      "averageRating": "4.5",
-      "ratingCount": "876",
-      "reviewCount": "876"
+      "averageRating": "4.6",
+      "ratingCount": "881",
+      "reviewCount": "881"
     },
     {
       "productCode": "3885SW303BS",
@@ -895,8 +895,8 @@
       "productCode": "64859P2",
       "price": "125 USD",
       "averageRating": "5.0",
-      "ratingCount": "605",
-      "reviewCount": "605"
+      "ratingCount": "606",
+      "reviewCount": "606"
     },
     {
       "productCode": "26095P3",
@@ -909,8 +909,8 @@
       "productCode": "194901P4",
       "price": "139 USD",
       "averageRating": "5.0",
-      "ratingCount": "1157",
-      "reviewCount": "1157"
+      "ratingCount": "1161",
+      "reviewCount": "1161"
     },
     {
       "productCode": "378720P1",
@@ -1014,8 +1014,8 @@
       "productCode": "67842P3",
       "price": "79 USD",
       "averageRating": "5.0",
-      "ratingCount": "193",
-      "reviewCount": "193"
+      "ratingCount": "194",
+      "reviewCount": "194"
     },
     {
       "productCode": "5396P10",
@@ -1042,8 +1042,8 @@
       "productCode": "36129P1",
       "price": "29 USD",
       "averageRating": "4.7",
-      "ratingCount": "9561",
-      "reviewCount": "9561"
+      "ratingCount": "9569",
+      "reviewCount": "9569"
     },
     {
       "productCode": "2956PIKEPL",
@@ -1056,8 +1056,8 @@
       "productCode": "23161P1",
       "price": "73 USD",
       "averageRating": "4.9",
-      "ratingCount": "4869",
-      "reviewCount": "4869"
+      "ratingCount": "4874",
+      "reviewCount": "4874"
     },
     {
       "productCode": "2956EXCLUSIVE",
@@ -1077,15 +1077,15 @@
       "productCode": "2960HARBOR",
       "price": "46 USD",
       "averageRating": "4.7",
-      "ratingCount": "2289",
-      "reviewCount": "2289"
+      "ratingCount": "2291",
+      "reviewCount": "2291"
     },
     {
       "productCode": "3657RAINIER",
       "price": "189 USD",
       "averageRating": "4.8",
-      "ratingCount": "3725",
-      "reviewCount": "3725"
+      "ratingCount": "3728",
+      "reviewCount": "3728"
     },
     {
       "productCode": "5396MTR",
@@ -1105,8 +1105,8 @@
       "productCode": "3132SMB",
       "price": "125 USD",
       "averageRating": "4.5",
-      "ratingCount": "1502",
-      "reviewCount": "1502"
+      "ratingCount": "1503",
+      "reviewCount": "1503"
     },
     {
       "productCode": "8647P594",
@@ -1119,15 +1119,15 @@
       "productCode": "70275P1",
       "price": "55 USD",
       "averageRating": "5.0",
-      "ratingCount": "964",
-      "reviewCount": "964"
+      "ratingCount": "966",
+      "reviewCount": "966"
     },
     {
       "productCode": "53254P1",
       "price": "70 USD",
       "averageRating": "4.8",
-      "ratingCount": "1144",
-      "reviewCount": "1144"
+      "ratingCount": "1145",
+      "reviewCount": "1145"
     },
     {
       "productCode": "362397P1",
@@ -1196,15 +1196,15 @@
       "productCode": "6938NAPATRLY",
       "price": "145 USD",
       "averageRating": "4.5",
-      "ratingCount": "880",
-      "reviewCount": "880"
+      "ratingCount": "881",
+      "reviewCount": "881"
     },
     {
       "productCode": "6285P4",
       "price": "151.48 USD",
       "averageRating": "4.9",
-      "ratingCount": "1112",
-      "reviewCount": "1112"
+      "ratingCount": "1113",
+      "reviewCount": "1113"
     },
     {
       "productCode": "339737P1",
@@ -1252,8 +1252,8 @@
       "productCode": "175643P1",
       "price": "599 USD",
       "averageRating": "4.8",
-      "ratingCount": "152",
-      "reviewCount": "152"
+      "ratingCount": "153",
+      "reviewCount": "153"
     },
     {
       "productCode": "396101P2",
@@ -1280,8 +1280,8 @@
       "productCode": "2535P4",
       "price": "104.94 USD",
       "averageRating": "4.6",
-      "ratingCount": "1006",
-      "reviewCount": "1006"
+      "ratingCount": "1007",
+      "reviewCount": "1007"
     },
     {
       "productCode": "271742P1",
@@ -1525,8 +1525,8 @@
       "productCode": "18678CS",
       "price": "359.32 USD",
       "averageRating": "4.8",
-      "ratingCount": "2052",
-      "reviewCount": "2052"
+      "ratingCount": "2054",
+      "reviewCount": "2054"
     },
     {
       "productCode": "6613P24",
@@ -1994,8 +1994,8 @@
       "productCode": "162351P6",
       "price": "120 USD",
       "averageRating": "4.3",
-      "ratingCount": "1000",
-      "reviewCount": "1000"
+      "ratingCount": "1004",
+      "reviewCount": "1004"
     },
     {
       "productCode": "321860P2",
@@ -2029,8 +2029,8 @@
       "productCode": "189623P3",
       "price": "125 USD",
       "averageRating": "4.7",
-      "ratingCount": "710",
-      "reviewCount": "710"
+      "ratingCount": "711",
+      "reviewCount": "711"
     },
     {
       "productCode": "325517P1",
@@ -2085,8 +2085,8 @@
       "productCode": "3925OBW",
       "price": "159 USD",
       "averageRating": "4.7",
-      "ratingCount": "368",
-      "reviewCount": "368"
+      "ratingCount": "371",
+      "reviewCount": "371"
     },
     {
       "productCode": "3925P1",
@@ -2106,29 +2106,29 @@
       "productCode": "15880P21",
       "price": "119.23 USD",
       "averageRating": "4.9",
-      "ratingCount": "334",
-      "reviewCount": "334"
+      "ratingCount": "336",
+      "reviewCount": "336"
     },
     {
       "productCode": "15880P10",
       "price": "134.81 USD",
       "averageRating": "4.9",
-      "ratingCount": "1523",
-      "reviewCount": "1523"
+      "ratingCount": "1524",
+      "reviewCount": "1524"
     },
     {
       "productCode": "32242P1",
       "price": "238.53 USD",
       "averageRating": "4.9",
-      "ratingCount": "1892",
-      "reviewCount": "1892"
+      "ratingCount": "1896",
+      "reviewCount": "1896"
     },
     {
       "productCode": "291644P1",
       "price": "110.50 USD",
       "averageRating": "4.9",
-      "ratingCount": "694",
-      "reviewCount": "694"
+      "ratingCount": "696",
+      "reviewCount": "696"
     },
     {
       "productCode": "115255P2",
@@ -2197,29 +2197,29 @@
       "productCode": "6349DAYTOUR",
       "price": "89 USD",
       "averageRating": "4.7",
-      "ratingCount": "3775",
-      "reviewCount": "3775"
+      "ratingCount": "3776",
+      "reviewCount": "3776"
     },
     {
       "productCode": "6349NIGHT",
       "price": "69 USD",
       "averageRating": "4.7",
-      "ratingCount": "7315",
-      "reviewCount": "7315"
+      "ratingCount": "7317",
+      "reviewCount": "7317"
     },
     {
       "productCode": "6766P11",
       "price": "69 USD",
       "averageRating": "4.6",
-      "ratingCount": "6202",
-      "reviewCount": "6202"
+      "ratingCount": "6220",
+      "reviewCount": "6220"
     },
     {
       "productCode": "41377P2",
       "price": "89 USD",
       "averageRating": "4.8",
-      "ratingCount": "2204",
-      "reviewCount": "2204"
+      "ratingCount": "2207",
+      "reviewCount": "2207"
     },
     {
       "productCode": "60725P1",
@@ -2267,15 +2267,15 @@
       "productCode": "6766SIGTOUR",
       "price": "99 USD",
       "averageRating": "4.7",
-      "ratingCount": "1717",
-      "reviewCount": "1717"
+      "ratingCount": "1718",
+      "reviewCount": "1718"
     },
     {
       "productCode": "7812P219",
       "price": "89 USD",
       "averageRating": "4.7",
-      "ratingCount": "379",
-      "reviewCount": "379"
+      "ratingCount": "382",
+      "reviewCount": "382"
     },
     {
       "productCode": "2384P20",
@@ -2288,15 +2288,15 @@
       "productCode": "5769MTVN",
       "price": "95 USD",
       "averageRating": "4.0",
-      "ratingCount": "997",
-      "reviewCount": "997"
+      "ratingCount": "998",
+      "reviewCount": "998"
     },
     {
       "productCode": "5580ARC",
       "price": "53.70 USD",
       "averageRating": "4.8",
-      "ratingCount": "17311",
-      "reviewCount": "17311"
+      "ratingCount": "17316",
+      "reviewCount": "17316"
     },
     {
       "productCode": "76126P2",
@@ -2442,8 +2442,8 @@
       "productCode": "7812P19",
       "price": "89 USD",
       "averageRating": "4.9",
-      "ratingCount": "1070",
-      "reviewCount": "1070"
+      "ratingCount": "1071",
+      "reviewCount": "1071"
     },
     {
       "productCode": "3283BWW",
@@ -2477,8 +2477,8 @@
       "productCode": "66111P3",
       "price": "39 USD",
       "averageRating": "4.9",
-      "ratingCount": "8573",
-      "reviewCount": "8573"
+      "ratingCount": "8581",
+      "reviewCount": "8581"
     },
     {
       "productCode": "26797P4",
@@ -2498,15 +2498,15 @@
       "productCode": "70284P1",
       "price": "59 USD",
       "averageRating": "5.0",
-      "ratingCount": "3108",
-      "reviewCount": "3108"
+      "ratingCount": "3109",
+      "reviewCount": "3109"
     },
     {
       "productCode": "5046BOS_OTT",
       "price": "52 USD",
       "averageRating": "4.3",
-      "ratingCount": "6257",
-      "reviewCount": "6257"
+      "ratingCount": "6258",
+      "reviewCount": "6258"
     },
     {
       "productCode": "7812P131",
@@ -2519,8 +2519,8 @@
       "productCode": "7812P18",
       "price": "74.99 USD",
       "averageRating": "4.8",
-      "ratingCount": "1709",
-      "reviewCount": "1709"
+      "ratingCount": "1712",
+      "reviewCount": "1712"
     },
     {
       "productCode": "400049P3",
@@ -2666,29 +2666,29 @@
       "productCode": "86032P1",
       "price": "65 USD",
       "averageRating": "4.8",
-      "ratingCount": "565",
-      "reviewCount": "565"
+      "ratingCount": "566",
+      "reviewCount": "566"
     },
     {
       "productCode": "8841P34",
       "price": "59 USD",
       "averageRating": "4.9",
-      "ratingCount": "1105",
-      "reviewCount": "1105"
+      "ratingCount": "1106",
+      "reviewCount": "1106"
     },
     {
       "productCode": "5582660P3",
       "price": "69 USD",
       "averageRating": "4.6",
-      "ratingCount": "133",
-      "reviewCount": "133"
+      "ratingCount": "134",
+      "reviewCount": "134"
     },
     {
       "productCode": "6314PHILSEG",
       "price": "69 USD",
       "averageRating": "4.8",
-      "ratingCount": "882",
-      "reviewCount": "882"
+      "ratingCount": "886",
+      "reviewCount": "886"
     },
     {
       "productCode": "5042PHLSPI",
@@ -2708,8 +2708,8 @@
       "productCode": "8841P27",
       "price": "61 USD",
       "averageRating": "5.0",
-      "ratingCount": "357",
-      "reviewCount": "357"
+      "ratingCount": "359",
+      "reviewCount": "359"
     },
     {
       "productCode": "25140P1",
@@ -2764,8 +2764,8 @@
       "productCode": "156172P1",
       "price": "198 USD",
       "averageRating": "5.0",
-      "ratingCount": "1087",
-      "reviewCount": "1087"
+      "ratingCount": "1089",
+      "reviewCount": "1089"
     },
     {
       "productCode": "6252SCENIC",
@@ -2841,8 +2841,8 @@
       "productCode": "460738P6",
       "price": "145 USD",
       "averageRating": "4.9",
-      "ratingCount": "210",
-      "reviewCount": "210"
+      "ratingCount": "213",
+      "reviewCount": "213"
     },
     {
       "productCode": "342881P1",
@@ -2862,8 +2862,8 @@
       "productCode": "6029WINTER",
       "price": "219 USD",
       "averageRating": "5.0",
-      "ratingCount": "323",
-      "reviewCount": "323"
+      "ratingCount": "324",
+      "reviewCount": "324"
     },
     {
       "productCode": "156172P5",
@@ -2932,8 +2932,8 @@
       "productCode": "424860P1",
       "price": "156 USD",
       "averageRating": "5.0",
-      "ratingCount": "652",
-      "reviewCount": "652"
+      "ratingCount": "651",
+      "reviewCount": "651"
     },
     {
       "productCode": "450284P2",
@@ -3051,8 +3051,8 @@
       "productCode": "5555934P1",
       "price": "99 USD",
       "averageRating": "5.0",
-      "ratingCount": "2025",
-      "reviewCount": "2025"
+      "ratingCount": "2033",
+      "reviewCount": "2033"
     },
     {
       "productCode": "7016P4",
@@ -3289,43 +3289,43 @@
       "productCode": "2642P21",
       "price": "155.95 USD",
       "averageRating": "4.8",
-      "ratingCount": "1489",
-      "reviewCount": "1489"
+      "ratingCount": "1492",
+      "reviewCount": "1492"
     },
     {
       "productCode": "2642P34",
       "price": "149.95 USD",
       "averageRating": "4.8",
-      "ratingCount": "744",
-      "reviewCount": "744"
+      "ratingCount": "751",
+      "reviewCount": "751"
     },
     {
       "productCode": "2642P30",
       "price": "149.95 USD",
       "averageRating": "4.8",
-      "ratingCount": "454",
-      "reviewCount": "454"
+      "ratingCount": "456",
+      "reviewCount": "456"
     },
     {
       "productCode": "7506P2",
       "price": "135 USD",
       "averageRating": "4.9",
-      "ratingCount": "1508",
-      "reviewCount": "1508"
+      "ratingCount": "1510",
+      "reviewCount": "1510"
     },
     {
       "productCode": "7506P1",
       "price": "125 USD",
       "averageRating": "4.9",
-      "ratingCount": "1853",
-      "reviewCount": "1853"
+      "ratingCount": "1854",
+      "reviewCount": "1854"
     },
     {
       "productCode": "5395SUNSET",
       "price": "122.59 USD",
       "averageRating": "4.9",
-      "ratingCount": "914",
-      "reviewCount": "914"
+      "ratingCount": "916",
+      "reviewCount": "916"
     },
     {
       "productCode": "5264HDRS",
@@ -3345,29 +3345,29 @@
       "productCode": "6426SHARKECO",
       "price": "99 USD",
       "averageRating": "5.0",
-      "ratingCount": "3463",
-      "reviewCount": "3463"
+      "ratingCount": "3468",
+      "reviewCount": "3468"
     },
     {
       "productCode": "2642P6",
       "price": "92.95 USD",
       "averageRating": "4.3",
-      "ratingCount": "1993",
-      "reviewCount": "1993"
+      "ratingCount": "1998",
+      "reviewCount": "1998"
     },
     {
       "productCode": "44502P1",
       "price": "90.19 USD",
       "averageRating": "4.9",
-      "ratingCount": "2020",
-      "reviewCount": "2020"
+      "ratingCount": "2025",
+      "reviewCount": "2025"
     },
     {
       "productCode": "7812P77",
       "price": "108 USD",
       "averageRating": "4.8",
-      "ratingCount": "330",
-      "reviewCount": "330"
+      "ratingCount": "333",
+      "reviewCount": "333"
     },
     {
       "productCode": "328038P8",
@@ -3380,15 +3380,15 @@
       "productCode": "18235P1",
       "price": "80 USD",
       "averageRating": "4.9",
-      "ratingCount": "2413",
-      "reviewCount": "2413"
+      "ratingCount": "2417",
+      "reviewCount": "2417"
     },
     {
       "productCode": "5264DC",
       "price": "73.21 USD",
       "averageRating": "4.7",
-      "ratingCount": "1254",
-      "reviewCount": "1254"
+      "ratingCount": "1255",
+      "reviewCount": "1255"
     },
     {
       "productCode": "2642P16",
@@ -3443,8 +3443,8 @@
       "productCode": "123164P1",
       "price": "119 USD",
       "averageRating": "4.9",
-      "ratingCount": "2646",
-      "reviewCount": "2646"
+      "ratingCount": "2647",
+      "reviewCount": "2647"
     },
     {
       "productCode": "120040P3",
@@ -3478,8 +3478,8 @@
       "productCode": "3170P32",
       "price": "89 USD",
       "averageRating": "4.9",
-      "ratingCount": "1604",
-      "reviewCount": "1604"
+      "ratingCount": "1607",
+      "reviewCount": "1607"
     },
     {
       "productCode": "42627P1",
@@ -3499,8 +3499,8 @@
       "productCode": "109065P4",
       "price": "80 USD",
       "averageRating": "4.9",
-      "ratingCount": "705",
-      "reviewCount": "705"
+      "ratingCount": "707",
+      "reviewCount": "707"
     },
     {
       "productCode": "105290P7",
@@ -3520,15 +3520,15 @@
       "productCode": "39750P18",
       "price": "75 USD",
       "averageRating": "4.9",
-      "ratingCount": "221",
-      "reviewCount": "221"
+      "ratingCount": "229",
+      "reviewCount": "229"
     },
     {
       "productCode": "37177P6",
       "price": "74.54 USD",
       "averageRating": "4.4",
-      "ratingCount": "480",
-      "reviewCount": "480"
+      "ratingCount": "482",
+      "reviewCount": "482"
     },
     {
       "productCode": "5039P5",
@@ -3562,15 +3562,15 @@
       "productCode": "169162P11",
       "price": "299 USD",
       "averageRating": "5.0",
-      "ratingCount": "376",
-      "reviewCount": "376"
+      "ratingCount": "377",
+      "reviewCount": "377"
     },
     {
       "productCode": "169162P5",
       "price": "184.50 USD",
       "averageRating": "5.0",
-      "ratingCount": "572",
-      "reviewCount": "572"
+      "ratingCount": "573",
+      "reviewCount": "573"
     },
     {
       "productCode": "44152P2",
@@ -3583,8 +3583,8 @@
       "productCode": "44152P1",
       "price": "295 USD",
       "averageRating": "4.9",
-      "ratingCount": "761",
-      "reviewCount": "761"
+      "ratingCount": "762",
+      "reviewCount": "762"
     },
     {
       "productCode": "5698ADEAST",
@@ -3632,8 +3632,8 @@
       "productCode": "5190PRIVATE",
       "price": "140.25 USD",
       "averageRating": "4.7",
-      "ratingCount": "519",
-      "reviewCount": "519"
+      "ratingCount": "520",
+      "reviewCount": "520"
     },
     {
       "productCode": "143322P5",
@@ -3653,8 +3653,8 @@
       "productCode": "86313P1",
       "price": "159 USD",
       "averageRating": "4.6",
-      "ratingCount": "283",
-      "reviewCount": "283"
+      "ratingCount": "284",
+      "reviewCount": "284"
     },
     {
       "productCode": "5546582P1",
@@ -3667,15 +3667,15 @@
       "productCode": "270280P1",
       "price": "89.99 USD",
       "averageRating": "4.5",
-      "ratingCount": "516",
-      "reviewCount": "516"
+      "ratingCount": "517",
+      "reviewCount": "517"
     },
     {
       "productCode": "50605P1",
       "price": "85 USD",
       "averageRating": "4.6",
-      "ratingCount": "721",
-      "reviewCount": "721"
+      "ratingCount": "722",
+      "reviewCount": "722"
     },
     {
       "productCode": "293665P1",
@@ -3695,8 +3695,8 @@
       "productCode": "389518P4",
       "price": "675 USD",
       "averageRating": "4.9",
-      "ratingCount": "114",
-      "reviewCount": "114"
+      "ratingCount": "115",
+      "reviewCount": "115"
     },
     {
       "productCode": "378404P5",
@@ -3737,8 +3737,8 @@
       "productCode": "284504P1",
       "price": "180 USD",
       "averageRating": "4.8",
-      "ratingCount": "305",
-      "reviewCount": "305"
+      "ratingCount": "306",
+      "reviewCount": "306"
     },
     {
       "productCode": "457279P1",
@@ -3779,8 +3779,8 @@
       "productCode": "389518P9",
       "price": "137 USD",
       "averageRating": "4.9",
-      "ratingCount": "110",
-      "reviewCount": "110"
+      "ratingCount": "111",
+      "reviewCount": "111"
     },
     {
       "productCode": "268216P7",
@@ -3828,8 +3828,8 @@
       "productCode": "30481P13",
       "price": "99 USD",
       "averageRating": "5.0",
-      "ratingCount": "570",
-      "reviewCount": "570"
+      "ratingCount": "571",
+      "reviewCount": "571"
     },
     {
       "productCode": "132218P140",
@@ -3891,8 +3891,8 @@
       "productCode": "5412OLYM",
       "price": "368 USD",
       "averageRating": "4.9",
-      "ratingCount": "1072",
-      "reviewCount": "1072"
+      "ratingCount": "1073",
+      "reviewCount": "1073"
     },
     {
       "productCode": "5412P36",
@@ -3940,8 +3940,8 @@
       "productCode": "12446P4",
       "price": "800 USD",
       "averageRating": "5.0",
-      "ratingCount": "98",
-      "reviewCount": "98"
+      "ratingCount": "100",
+      "reviewCount": "100"
     },
     {
       "productCode": "70444P6",
@@ -3954,15 +3954,15 @@
       "productCode": "28456P1",
       "price": "540 USD",
       "averageRating": "4.8",
-      "ratingCount": "819",
-      "reviewCount": "819"
+      "ratingCount": "821",
+      "reviewCount": "821"
     },
     {
       "productCode": "117916P9",
       "price": "225 USD",
       "averageRating": "4.7",
-      "ratingCount": "582",
-      "reviewCount": "582"
+      "ratingCount": "583",
+      "reviewCount": "583"
     },
     {
       "productCode": "179218P23",
@@ -3975,15 +3975,15 @@
       "productCode": "368856P1",
       "price": "199 USD",
       "averageRating": "4.8",
-      "ratingCount": "88",
-      "reviewCount": "88"
+      "ratingCount": "89",
+      "reviewCount": "89"
     },
     {
       "productCode": "6981P1",
       "price": "178 USD",
       "averageRating": "4.6",
-      "ratingCount": "530",
-      "reviewCount": "530"
+      "ratingCount": "532",
+      "reviewCount": "532"
     },
     {
       "productCode": "189546P8",
@@ -4003,8 +4003,8 @@
       "productCode": "452226P3",
       "price": "149 USD",
       "averageRating": "4.5",
-      "ratingCount": "196",
-      "reviewCount": "196"
+      "ratingCount": "198",
+      "reviewCount": "198"
     },
     {
       "productCode": "23607",
@@ -4024,36 +4024,36 @@
       "productCode": "64146P1",
       "price": "135.08 USD",
       "averageRating": "4.1",
-      "ratingCount": "1643",
-      "reviewCount": "1643"
+      "ratingCount": "1647",
+      "reviewCount": "1647"
     },
     {
       "productCode": "33188P2",
       "price": "128 USD",
       "averageRating": "4.3",
-      "ratingCount": "924",
-      "reviewCount": "924"
+      "ratingCount": "926",
+      "reviewCount": "926"
     },
     {
       "productCode": "166842P1",
       "price": "115 USD",
       "averageRating": "4.8",
-      "ratingCount": "1832",
-      "reviewCount": "1832"
+      "ratingCount": "1834",
+      "reviewCount": "1834"
     },
     {
       "productCode": "375182P1",
       "price": "109 USD",
       "averageRating": "4.8",
-      "ratingCount": "11563",
-      "reviewCount": "11563"
+      "ratingCount": "11610",
+      "reviewCount": "11610"
     },
     {
       "productCode": "469693P1",
       "price": "106.59 USD",
       "averageRating": "4.9",
-      "ratingCount": "883",
-      "reviewCount": "883"
+      "ratingCount": "887",
+      "reviewCount": "887"
     },
     {
       "productCode": "3961P32",
@@ -4066,15 +4066,15 @@
       "productCode": "5563928P2",
       "price": "100 USD",
       "averageRating": "4.9",
-      "ratingCount": "185",
-      "reviewCount": "185"
+      "ratingCount": "188",
+      "reviewCount": "188"
     },
     {
       "productCode": "5501HASKY",
       "price": "565 USD",
       "averageRating": "4.9",
-      "ratingCount": "858",
-      "reviewCount": "858"
+      "ratingCount": "859",
+      "reviewCount": "859"
     },
     {
       "productCode": "5069WEST60",
@@ -4094,8 +4094,8 @@
       "productCode": "7029OGGHAN",
       "price": "341.11 USD",
       "averageRating": "4.8",
-      "ratingCount": "357",
-      "reviewCount": "357"
+      "ratingCount": "359",
+      "reviewCount": "359"
     },
     {
       "productCode": "5069DOM",
@@ -4122,8 +4122,8 @@
       "productCode": "320015P2",
       "price": "299 USD",
       "averageRating": "5.0",
-      "ratingCount": "240",
-      "reviewCount": "240"
+      "ratingCount": "241",
+      "reviewCount": "241"
     },
     {
       "productCode": "64708P2",
@@ -4157,8 +4157,8 @@
       "productCode": "2360M5",
       "price": "216.63 USD",
       "averageRating": "4.5",
-      "ratingCount": "268",
-      "reviewCount": "268"
+      "ratingCount": "269",
+      "reviewCount": "269"
     },
     {
       "productCode": "62707P3",
@@ -4171,15 +4171,15 @@
       "productCode": "241329P1",
       "price": "192.56 USD",
       "averageRating": "4.8",
-      "ratingCount": "744",
-      "reviewCount": "744"
+      "ratingCount": "748",
+      "reviewCount": "748"
     },
     {
       "productCode": "2784P8",
       "price": "278 USD",
       "averageRating": "4.6",
-      "ratingCount": "1511",
-      "reviewCount": "1511"
+      "ratingCount": "1516",
+      "reviewCount": "1516"
     },
     {
       "productCode": "3087MOLL",
@@ -4192,8 +4192,8 @@
       "productCode": "166701P1",
       "price": "283 USD",
       "averageRating": "4.5",
-      "ratingCount": "274",
-      "reviewCount": "274"
+      "ratingCount": "279",
+      "reviewCount": "279"
     },
     {
       "productCode": "124957P2",
@@ -4206,36 +4206,36 @@
       "productCode": "5069WEST45",
       "price": "332.69 USD",
       "averageRating": "4.8",
-      "ratingCount": "786",
-      "reviewCount": "786"
+      "ratingCount": "787",
+      "reviewCount": "787"
     },
     {
       "productCode": "6651BIOD",
       "price": "253.53 USD",
       "averageRating": "4.9",
-      "ratingCount": "7225",
-      "reviewCount": "7225"
+      "ratingCount": "7237",
+      "reviewCount": "7237"
     },
     {
       "productCode": "22796P3",
       "price": "153.34 USD",
       "averageRating": "4.8",
-      "ratingCount": "3242",
-      "reviewCount": "3242"
+      "ratingCount": "3259",
+      "reviewCount": "3259"
     },
     {
       "productCode": "270152P1",
       "price": "404.31 USD",
       "averageRating": "4.8",
-      "ratingCount": "1933",
-      "reviewCount": "1933"
+      "ratingCount": "1934",
+      "reviewCount": "1934"
     },
     {
       "productCode": "6651P4",
       "price": "286.74 USD",
       "averageRating": "4.9",
-      "ratingCount": "1777",
-      "reviewCount": "1777"
+      "ratingCount": "1780",
+      "reviewCount": "1780"
     },
     {
       "productCode": "7443P9",
@@ -4276,8 +4276,8 @@
       "productCode": "8944P16",
       "price": "595 USD",
       "averageRating": "5.0",
-      "ratingCount": "202",
-      "reviewCount": "202"
+      "ratingCount": "203",
+      "reviewCount": "203"
     },
     {
       "productCode": "3388P1",
@@ -4290,8 +4290,8 @@
       "productCode": "190952P3",
       "price": "767.97 USD",
       "averageRating": "4.8",
-      "ratingCount": "134",
-      "reviewCount": "134"
+      "ratingCount": "136",
+      "reviewCount": "136"
     },
     {
       "productCode": "110657P2",
@@ -4311,15 +4311,15 @@
       "productCode": "106191P10",
       "price": "429 USD",
       "averageRating": "5.0",
-      "ratingCount": "1841",
-      "reviewCount": "1841"
+      "ratingCount": "1847",
+      "reviewCount": "1847"
     },
     {
       "productCode": "441243P1",
       "price": "399 USD",
       "averageRating": "4.8",
-      "ratingCount": "442",
-      "reviewCount": "442"
+      "ratingCount": "447",
+      "reviewCount": "447"
     },
     {
       "productCode": "277445P2",
@@ -4346,8 +4346,8 @@
       "productCode": "132411P3",
       "price": "207 USD",
       "averageRating": "4.9",
-      "ratingCount": "147",
-      "reviewCount": "147"
+      "ratingCount": "148",
+      "reviewCount": "148"
     },
     {
       "productCode": "132411P2",
@@ -4367,8 +4367,8 @@
       "productCode": "7062WCWFT1",
       "price": "280 USD",
       "averageRating": "5.0",
-      "ratingCount": "220",
-      "reviewCount": "220"
+      "ratingCount": "221",
+      "reviewCount": "221"
     },
     {
       "productCode": "2064P6",
@@ -4388,15 +4388,15 @@
       "productCode": "24198P1",
       "price": "125 USD",
       "averageRating": "4.8",
-      "ratingCount": "1498",
-      "reviewCount": "1498"
+      "ratingCount": "1499",
+      "reviewCount": "1499"
     },
     {
       "productCode": "2360KAUAI",
       "price": "278.54 USD",
       "averageRating": "4.6",
-      "ratingCount": "611",
-      "reviewCount": "611"
+      "ratingCount": "615",
+      "reviewCount": "615"
     },
     {
       "productCode": "5655PLANTATION",
@@ -4409,8 +4409,8 @@
       "productCode": "6654P2",
       "price": "166.49 USD",
       "averageRating": "5.0",
-      "ratingCount": "7607",
-      "reviewCount": "7607"
+      "ratingCount": "7615",
+      "reviewCount": "7615"
     },
     {
       "productCode": "28456P13",
@@ -4443,16 +4443,16 @@
     {
       "productCode": "287816P1",
       "price": "999 USD",
-      "averageRating": "4.8",
-      "ratingCount": "65",
-      "reviewCount": "65"
+      "averageRating": "4.9",
+      "ratingCount": "67",
+      "reviewCount": "67"
     },
     {
       "productCode": "2804MKS",
       "price": "313.09 USD",
       "averageRating": "4.9",
-      "ratingCount": "1700",
-      "reviewCount": "1700"
+      "ratingCount": "1704",
+      "reviewCount": "1704"
     },
     {
       "productCode": "8945P14",
@@ -4465,15 +4465,15 @@
       "productCode": "88002P3",
       "price": "260 USD",
       "averageRating": "4.8",
-      "ratingCount": "1883",
-      "reviewCount": "1883"
+      "ratingCount": "1892",
+      "reviewCount": "1892"
     },
     {
       "productCode": "358276P1",
       "price": "250 USD",
       "averageRating": "4.8",
-      "ratingCount": "444",
-      "reviewCount": "444"
+      "ratingCount": "445",
+      "reviewCount": "445"
     },
     {
       "productCode": "26811P1",
@@ -4514,8 +4514,8 @@
       "productCode": "207802P1",
       "price": "50 USD",
       "averageRating": "5.0",
-      "ratingCount": "590",
-      "reviewCount": "590"
+      "ratingCount": "595",
+      "reviewCount": "595"
     },
     {
       "productCode": "41410P10",
@@ -4556,15 +4556,15 @@
       "productCode": "8950P37",
       "price": "169 USD",
       "averageRating": "4.9",
-      "ratingCount": "191",
-      "reviewCount": "191"
+      "ratingCount": "192",
+      "reviewCount": "192"
     },
     {
       "productCode": "59646P2",
       "price": "139 USD",
       "averageRating": "4.9",
-      "ratingCount": "469",
-      "reviewCount": "469"
+      "ratingCount": "471",
+      "reviewCount": "471"
     },
     {
       "productCode": "8950P29",
@@ -4591,8 +4591,8 @@
       "productCode": "323041P1",
       "price": "85 USD",
       "averageRating": "4.9",
-      "ratingCount": "428",
-      "reviewCount": "428"
+      "ratingCount": "429",
+      "reviewCount": "429"
     },
     {
       "productCode": "128737P1",
@@ -4619,8 +4619,8 @@
       "productCode": "72188P1",
       "price": "89 USD",
       "averageRating": "4.9",
-      "ratingCount": "207",
-      "reviewCount": "207"
+      "ratingCount": "208",
+      "reviewCount": "208"
     },
     {
       "productCode": "59646P3",
@@ -4731,8 +4731,8 @@
       "productCode": "5653780P1",
       "price": "189.05 USD",
       "averageRating": "5.0",
-      "ratingCount": "47",
-      "reviewCount": "47"
+      "ratingCount": "48",
+      "reviewCount": "48"
     },
     {
       "productCode": "210815P2",
@@ -4815,8 +4815,8 @@
       "productCode": "10428P6",
       "price": "67.22 USD",
       "averageRating": "4.9",
-      "ratingCount": "1041",
-      "reviewCount": "1041"
+      "ratingCount": "1042",
+      "reviewCount": "1042"
     },
     {
       "productCode": "87115P27",
@@ -4850,8 +4850,8 @@
       "productCode": "10428P1",
       "price": "49 USD",
       "averageRating": "4.9",
-      "ratingCount": "2469",
-      "reviewCount": "2469"
+      "ratingCount": "2472",
+      "reviewCount": "2472"
     },
     {
       "productCode": "244340P2",
@@ -4885,8 +4885,8 @@
       "productCode": "57338P1",
       "price": "68 USD",
       "averageRating": "5.0",
-      "ratingCount": "1471",
-      "reviewCount": "1471"
+      "ratingCount": "1472",
+      "reviewCount": "1472"
     },
     {
       "productCode": "42365P4",
@@ -4912,9 +4912,9 @@
     {
       "productCode": "134057P1",
       "price": "75 USD",
-      "averageRating": "5.0",
-      "ratingCount": "26",
-      "reviewCount": "26"
+      "averageRating": "4.9",
+      "ratingCount": "27",
+      "reviewCount": "27"
     },
     {
       "productCode": "192749P7",
@@ -4962,8 +4962,8 @@
       "productCode": "129206P2",
       "price": "65 USD",
       "averageRating": "4.8",
-      "ratingCount": "143",
-      "reviewCount": "143"
+      "ratingCount": "144",
+      "reviewCount": "144"
     },
     {
       "productCode": "129206P1",
@@ -4990,8 +4990,8 @@
       "productCode": "192749P6",
       "price": "96 USD",
       "averageRating": "4.9",
-      "ratingCount": "247",
-      "reviewCount": "247"
+      "ratingCount": "248",
+      "reviewCount": "248"
     },
     {
       "productCode": "192749P5",
@@ -5004,15 +5004,15 @@
       "productCode": "37391P17",
       "price": "64 USD",
       "averageRating": "4.8",
-      "ratingCount": "246",
-      "reviewCount": "246"
+      "ratingCount": "247",
+      "reviewCount": "247"
     },
     {
       "productCode": "192749P1",
       "price": "30 USD",
       "averageRating": "4.9",
-      "ratingCount": "765",
-      "reviewCount": "765"
+      "ratingCount": "769",
+      "reviewCount": "769"
     },
     {
       "productCode": "5920CITY",
@@ -5025,15 +5025,15 @@
       "productCode": "298059P2",
       "price": "49.99 USD",
       "averageRating": "4.8",
-      "ratingCount": "283",
-      "reviewCount": "283"
+      "ratingCount": "284",
+      "reviewCount": "284"
     },
     {
       "productCode": "333327P1",
       "price": "26 USD",
       "averageRating": "4.6",
-      "ratingCount": "84",
-      "reviewCount": "84"
+      "ratingCount": "85",
+      "reviewCount": "85"
     },
     {
       "productCode": "192749P8",
@@ -5473,8 +5473,8 @@
       "productCode": "103194P1",
       "price": "270.51 USD",
       "averageRating": "5.0",
-      "ratingCount": "707",
-      "reviewCount": "707"
+      "ratingCount": "708",
+      "reviewCount": "708"
     },
     {
       "productCode": "306564P1",
@@ -5501,8 +5501,8 @@
       "productCode": "62043P1",
       "price": "161.14 USD",
       "averageRating": "4.8",
-      "ratingCount": "1071",
-      "reviewCount": "1071"
+      "ratingCount": "1072",
+      "reviewCount": "1072"
     },
     {
       "productCode": "2452L02",
@@ -5515,8 +5515,8 @@
       "productCode": "75760P71",
       "price": "132.69 USD",
       "averageRating": "4.8",
-      "ratingCount": "1031",
-      "reviewCount": "1031"
+      "ratingCount": "1032",
+      "reviewCount": "1032"
     },
     {
       "productCode": "6295LOBLEGFD",
@@ -5592,8 +5592,8 @@
       "productCode": "30791P192",
       "price": "93.43 USD",
       "averageRating": "4.8",
-      "ratingCount": "330",
-      "reviewCount": "330"
+      "ratingCount": "331",
+      "reviewCount": "331"
     },
     {
       "productCode": "24380P214",
@@ -5606,8 +5606,8 @@
       "productCode": "88461P3",
       "price": "182.96 USD",
       "averageRating": "4.9",
-      "ratingCount": "892",
-      "reviewCount": "892"
+      "ratingCount": "893",
+      "reviewCount": "893"
     },
     {
       "productCode": "393958P1",
@@ -5620,15 +5620,15 @@
       "productCode": "46018P3",
       "price": "169.91 USD",
       "averageRating": "4.8",
-      "ratingCount": "2724",
-      "reviewCount": "2724"
+      "ratingCount": "2729",
+      "reviewCount": "2729"
     },
     {
       "productCode": "64296P1",
       "price": "155.09 USD",
       "averageRating": "5.0",
-      "ratingCount": "1423",
-      "reviewCount": "1423"
+      "ratingCount": "1424",
+      "reviewCount": "1424"
     },
     {
       "productCode": "46334P42",
@@ -5641,22 +5641,22 @@
       "productCode": "6353P9",
       "price": "151.10 USD",
       "averageRating": "5.0",
-      "ratingCount": "1112",
-      "reviewCount": "1112"
+      "ratingCount": "1113",
+      "reviewCount": "1113"
     },
     {
       "productCode": "3731LOUVRE",
       "price": "75.32 USD",
       "averageRating": "4.5",
-      "ratingCount": "13845",
-      "reviewCount": "13845"
+      "ratingCount": "13870",
+      "reviewCount": "13870"
     },
     {
       "productCode": "67584P1",
       "price": "52.05 USD",
       "averageRating": "4.7",
-      "ratingCount": "1438",
-      "reviewCount": "1438"
+      "ratingCount": "1442",
+      "reviewCount": "1442"
     },
     {
       "productCode": "3588PARIS01",
@@ -5697,8 +5697,8 @@
       "productCode": "46334P22",
       "price": "80.94 USD",
       "averageRating": "4.7",
-      "ratingCount": "1213",
-      "reviewCount": "1213"
+      "ratingCount": "1214",
+      "reviewCount": "1214"
     },
     {
       "productCode": "110975P7",
@@ -5767,8 +5767,8 @@
       "productCode": "16168P24",
       "price": "112.90 USD",
       "averageRating": "4.8",
-      "ratingCount": "3338",
-      "reviewCount": "3338"
+      "ratingCount": "3343",
+      "reviewCount": "3343"
     },
     {
       "productCode": "43217P5",
@@ -5788,22 +5788,22 @@
       "productCode": "9866P31",
       "price": "138.67 USD",
       "averageRating": "4.9",
-      "ratingCount": "1195",
-      "reviewCount": "1195"
+      "ratingCount": "1199",
+      "reviewCount": "1199"
     },
     {
       "productCode": "9866P29",
       "price": "113.86 USD",
       "averageRating": "4.9",
-      "ratingCount": "8594",
-      "reviewCount": "8594"
+      "ratingCount": "8605",
+      "reviewCount": "8605"
     },
     {
       "productCode": "16168P23",
       "price": "68.32 USD",
       "averageRating": "4.7",
-      "ratingCount": "1160",
-      "reviewCount": "1160"
+      "ratingCount": "1161",
+      "reviewCount": "1161"
     },
     {
       "productCode": "5689P12",
@@ -5830,22 +5830,22 @@
       "productCode": "9866P55",
       "price": "92.03 USD",
       "averageRating": "4.9",
-      "ratingCount": "2261",
-      "reviewCount": "2261"
+      "ratingCount": "2263",
+      "reviewCount": "2263"
     },
     {
       "productCode": "75037P3",
       "price": "154.06 USD",
       "averageRating": "5.0",
-      "ratingCount": "1864",
-      "reviewCount": "1864"
+      "ratingCount": "1865",
+      "reviewCount": "1865"
     },
     {
       "productCode": "391465P2",
       "price": "89.42 USD",
       "averageRating": "4.9",
-      "ratingCount": "1779",
-      "reviewCount": "1779"
+      "ratingCount": "1784",
+      "reviewCount": "1784"
     },
     {
       "productCode": "367403P1",
@@ -5886,8 +5886,8 @@
       "productCode": "7812P3",
       "price": "125.86 USD",
       "averageRating": "5.0",
-      "ratingCount": "1107",
-      "reviewCount": "1107"
+      "ratingCount": "1108",
+      "reviewCount": "1108"
     },
     {
       "productCode": "20163P100",
@@ -5921,15 +5921,15 @@
       "productCode": "24338P3",
       "price": "79.95 USD",
       "averageRating": "4.9",
-      "ratingCount": "1864",
-      "reviewCount": "1864"
+      "ratingCount": "1876",
+      "reviewCount": "1876"
     },
     {
       "productCode": "3731VATICAN",
       "price": "116.49 USD",
       "averageRating": "4.5",
-      "ratingCount": "42499",
-      "reviewCount": "42499"
+      "ratingCount": "42534",
+      "reviewCount": "42534"
     },
     {
       "productCode": "140596P2",
@@ -5963,8 +5963,8 @@
       "productCode": "15693P31",
       "price": "149.38 USD",
       "averageRating": "4.8",
-      "ratingCount": "5320",
-      "reviewCount": "5320"
+      "ratingCount": "5325",
+      "reviewCount": "5325"
     },
     {
       "productCode": "15693STMARK",
@@ -5991,22 +5991,22 @@
       "productCode": "2635PDOLOMITE",
       "price": "237.39 USD",
       "averageRating": "4.6",
-      "ratingCount": "1571",
-      "reviewCount": "1571"
+      "ratingCount": "1570",
+      "reviewCount": "1570"
     },
     {
       "productCode": "7812P214",
       "price": "121.50 USD",
       "averageRating": "4.9",
-      "ratingCount": "352",
-      "reviewCount": "352"
+      "ratingCount": "354",
+      "reviewCount": "354"
     },
     {
       "productCode": "3731MURANO",
       "price": "56.74 USD",
       "averageRating": "4.7",
-      "ratingCount": "9880",
-      "reviewCount": "9880"
+      "ratingCount": "9898",
+      "reviewCount": "9898"
     },
     {
       "productCode": "92490P4",
@@ -6054,15 +6054,15 @@
       "productCode": "6624FOOD",
       "price": "108.86 USD",
       "averageRating": "4.9",
-      "ratingCount": "2755",
-      "reviewCount": "2755"
+      "ratingCount": "2760",
+      "reviewCount": "2760"
     },
     {
       "productCode": "375412P1",
       "price": "103.06 USD",
       "averageRating": "4.9",
-      "ratingCount": "4674",
-      "reviewCount": "4674"
+      "ratingCount": "4694",
+      "reviewCount": "4694"
     },
     {
       "productCode": "6464CITY",
@@ -6082,22 +6082,22 @@
       "productCode": "6412WALK",
       "price": "34.74 USD",
       "averageRating": "4.8",
-      "ratingCount": "1156",
-      "reviewCount": "1156"
+      "ratingCount": "1157",
+      "reviewCount": "1157"
     },
     {
       "productCode": "61268P6",
       "price": "40.55 USD",
       "averageRating": "4.8",
-      "ratingCount": "6670",
-      "reviewCount": "6670"
+      "ratingCount": "6679",
+      "reviewCount": "6679"
     },
     {
       "productCode": "75227P6",
       "price": "19.71 USD",
       "averageRating": "4.8",
-      "ratingCount": "33674",
-      "reviewCount": "33674"
+      "ratingCount": "33678",
+      "reviewCount": "33678"
     },
     {
       "productCode": "103208P1",
@@ -6117,8 +6117,8 @@
       "productCode": "7812P20",
       "price": "117.04 USD",
       "averageRating": "4.9",
-      "ratingCount": "2337",
-      "reviewCount": "2337"
+      "ratingCount": "2339",
+      "reviewCount": "2339"
     },
     {
       "productCode": "26444P13",
@@ -6145,8 +6145,8 @@
       "productCode": "37082P5",
       "price": "45.27 USD",
       "averageRating": "5.0",
-      "ratingCount": "345",
-      "reviewCount": "345"
+      "ratingCount": "346",
+      "reviewCount": "346"
     },
     {
       "productCode": "24779P1",
@@ -6173,15 +6173,15 @@
       "productCode": "33832P1",
       "price": "46.32 USD",
       "averageRating": "4.9",
-      "ratingCount": "7223",
-      "reviewCount": "7223"
+      "ratingCount": "7241",
+      "reviewCount": "7241"
     },
     {
       "productCode": "8962P3",
       "price": "86.85 USD",
       "averageRating": "4.5",
-      "ratingCount": "1320",
-      "reviewCount": "1320"
+      "ratingCount": "1322",
+      "reviewCount": "1322"
     },
     {
       "productCode": "5299MOHER",
@@ -6201,8 +6201,8 @@
       "productCode": "5300TITANIC",
       "price": "102.15 USD",
       "averageRating": "4.9",
-      "ratingCount": "4039",
-      "reviewCount": "4039"
+      "ratingCount": "4040",
+      "reviewCount": "4040"
     },
     {
       "productCode": "225004",
@@ -6278,8 +6278,8 @@
       "productCode": "7812P14",
       "price": "125.53 USD",
       "averageRating": "4.9",
-      "ratingCount": "1433",
-      "reviewCount": "1433"
+      "ratingCount": "1437",
+      "reviewCount": "1437"
     },
     {
       "productCode": "109681P1",
@@ -6299,8 +6299,8 @@
       "productCode": "5211P20",
       "price": "88.01 USD",
       "averageRating": "4.9",
-      "ratingCount": "2220",
-      "reviewCount": "2220"
+      "ratingCount": "2231",
+      "reviewCount": "2231"
     },
     {
       "productCode": "6898P9",
@@ -6411,22 +6411,22 @@
       "productCode": "5885P231",
       "price": "34 USD",
       "averageRating": "4.7",
-      "ratingCount": "17334",
-      "reviewCount": "17334"
+      "ratingCount": "17374",
+      "reviewCount": "17374"
     },
     {
       "productCode": "110186P7",
       "price": "39 USD",
       "averageRating": "4.8",
-      "ratingCount": "6926",
-      "reviewCount": "6926"
+      "ratingCount": "6929",
+      "reviewCount": "6929"
     },
     {
       "productCode": "308891P15",
       "price": "65 USD",
       "averageRating": "4.7",
-      "ratingCount": "6935",
-      "reviewCount": "6935"
+      "ratingCount": "6998",
+      "reviewCount": "6998"
     },
     {
       "productCode": "252732P1",
@@ -6467,8 +6467,8 @@
       "productCode": "12861P5",
       "price": "129 USD",
       "averageRating": "4.8",
-      "ratingCount": "4348",
-      "reviewCount": "4348"
+      "ratingCount": "4349",
+      "reviewCount": "4349"
     },
     {
       "productCode": "6200P5",
@@ -6481,29 +6481,29 @@
       "productCode": "308891P25",
       "price": "49 USD",
       "averageRating": "4.8",
-      "ratingCount": "1470",
-      "reviewCount": "1470"
+      "ratingCount": "1473",
+      "reviewCount": "1473"
     },
     {
       "productCode": "42786P2",
       "price": "69 USD",
       "averageRating": "4.7",
-      "ratingCount": "3081",
-      "reviewCount": "3081"
+      "ratingCount": "3090",
+      "reviewCount": "3090"
     },
     {
       "productCode": "368094P1",
       "price": "75 USD",
       "averageRating": "4.5",
-      "ratingCount": "3220",
-      "reviewCount": "3220"
+      "ratingCount": "3233",
+      "reviewCount": "3233"
     },
     {
       "productCode": "2736P31",
       "price": "399 USD",
       "averageRating": "4.8",
-      "ratingCount": "272",
-      "reviewCount": "272"
+      "ratingCount": "273",
+      "reviewCount": "273"
     },
     {
       "productCode": "22116P7",
@@ -6516,29 +6516,29 @@
       "productCode": "7053ZIP",
       "price": "118 USD",
       "averageRating": "4.9",
-      "ratingCount": "4125",
-      "reviewCount": "4125"
+      "ratingCount": "4145",
+      "reviewCount": "4145"
     },
     {
       "productCode": "24191P1",
       "price": "135 USD",
       "averageRating": "4.8",
-      "ratingCount": "2564",
-      "reviewCount": "2564"
+      "ratingCount": "2569",
+      "reviewCount": "2569"
     },
     {
       "productCode": "118966P4",
       "price": "99 USD",
       "averageRating": "4.8",
-      "ratingCount": "1045",
-      "reviewCount": "1045"
+      "ratingCount": "1048",
+      "reviewCount": "1048"
     },
     {
       "productCode": "46209P3",
       "price": "110 USD",
       "averageRating": "5.0",
-      "ratingCount": "355",
-      "reviewCount": "355"
+      "ratingCount": "356",
+      "reviewCount": "356"
     },
     {
       "productCode": "218207P4",
@@ -6551,15 +6551,15 @@
       "productCode": "428665P1",
       "price": "101.21 USD",
       "averageRating": "4.8",
-      "ratingCount": "296",
-      "reviewCount": "296"
+      "ratingCount": "297",
+      "reviewCount": "297"
     },
     {
       "productCode": "368259P2",
       "price": "63.08 USD",
       "averageRating": "5.0",
-      "ratingCount": "95",
-      "reviewCount": "95"
+      "ratingCount": "96",
+      "reviewCount": "96"
     },
     {
       "productCode": "46209P5",
@@ -6572,22 +6572,22 @@
       "productCode": "3714LUXSUNSET",
       "price": "109 USD",
       "averageRating": "4.8",
-      "ratingCount": "2452",
-      "reviewCount": "2452"
+      "ratingCount": "2454",
+      "reviewCount": "2454"
     },
     {
       "productCode": "3714P32",
       "price": "129 USD",
       "averageRating": "4.9",
-      "ratingCount": "2296",
-      "reviewCount": "2296"
+      "ratingCount": "2330",
+      "reviewCount": "2330"
     },
     {
       "productCode": "18372P1",
       "price": "99 USD",
       "averageRating": "4.9",
-      "ratingCount": "1070",
-      "reviewCount": "1070"
+      "ratingCount": "1077",
+      "reviewCount": "1077"
     },
     {
       "productCode": "8056P2",
@@ -6600,8 +6600,8 @@
       "productCode": "3714P39",
       "price": "149 USD",
       "averageRating": "4.8",
-      "ratingCount": "1000",
-      "reviewCount": "1000"
+      "ratingCount": "1011",
+      "reviewCount": "1011"
     },
     {
       "productCode": "220975P1",
@@ -6614,29 +6614,29 @@
       "productCode": "7054P7",
       "price": "100 USD",
       "averageRating": "5.0",
-      "ratingCount": "678",
-      "reviewCount": "678"
+      "ratingCount": "681",
+      "reviewCount": "681"
     },
     {
       "productCode": "13221P9",
       "price": "130 USD",
       "averageRating": "4.7",
-      "ratingCount": "631",
-      "reviewCount": "631"
+      "ratingCount": "632",
+      "reviewCount": "632"
     },
     {
       "productCode": "177104P1",
       "price": "65 USD",
       "averageRating": "4.5",
-      "ratingCount": "513",
-      "reviewCount": "513"
+      "ratingCount": "514",
+      "reviewCount": "514"
     },
     {
       "productCode": "303247P1",
       "price": "599 USD",
       "averageRating": "4.8",
-      "ratingCount": "326",
-      "reviewCount": "326"
+      "ratingCount": "327",
+      "reviewCount": "327"
     },
     {
       "productCode": "34186P2",
@@ -6670,8 +6670,8 @@
       "productCode": "89089P57",
       "price": "25 USD",
       "averageRating": "4.9",
-      "ratingCount": "3346",
-      "reviewCount": "3346"
+      "ratingCount": "3359",
+      "reviewCount": "3359"
     },
     {
       "productCode": "49313P1",
@@ -6698,8 +6698,8 @@
       "productCode": "173630P1",
       "price": "85 USD",
       "averageRating": "4.6",
-      "ratingCount": "447",
-      "reviewCount": "447"
+      "ratingCount": "448",
+      "reviewCount": "448"
     },
     {
       "productCode": "44685P2",
@@ -6726,8 +6726,8 @@
       "productCode": "19345P9",
       "price": "469 USD",
       "averageRating": "4.8",
-      "ratingCount": "1304",
-      "reviewCount": "1304"
+      "ratingCount": "1306",
+      "reviewCount": "1306"
     },
     {
       "productCode": "19345P27",
@@ -6754,8 +6754,8 @@
       "productCode": "148831P28",
       "price": "55 USD",
       "averageRating": "4.9",
-      "ratingCount": "360",
-      "reviewCount": "360"
+      "ratingCount": "363",
+      "reviewCount": "363"
     },
     {
       "productCode": "85155P2",
@@ -6775,8 +6775,8 @@
       "productCode": "226342P3",
       "price": "75 USD",
       "averageRating": "4.8",
-      "ratingCount": "1542",
-      "reviewCount": "1542"
+      "ratingCount": "1549",
+      "reviewCount": "1549"
     },
     {
       "productCode": "141439P1",
@@ -6796,8 +6796,8 @@
       "productCode": "5207LIMBIKE",
       "price": "65 USD",
       "averageRating": "4.8",
-      "ratingCount": "84",
-      "reviewCount": "84"
+      "ratingCount": "87",
+      "reviewCount": "87"
     },
     {
       "productCode": "20297P1",
@@ -6831,22 +6831,22 @@
       "productCode": "21715P2",
       "price": "75 USD",
       "averageRating": "4.7",
-      "ratingCount": "3450",
-      "reviewCount": "3450"
+      "ratingCount": "3454",
+      "reviewCount": "3454"
     },
     {
       "productCode": "8753P120",
       "price": "112 USD",
       "averageRating": "4.7",
-      "ratingCount": "839",
-      "reviewCount": "839"
+      "ratingCount": "842",
+      "reviewCount": "842"
     },
     {
       "productCode": "186670P1",
       "price": "199.44 USD",
       "averageRating": "5.0",
-      "ratingCount": "2293",
-      "reviewCount": "2293"
+      "ratingCount": "2295",
+      "reviewCount": "2295"
     },
     {
       "productCode": "179234P2",
@@ -6859,22 +6859,22 @@
       "productCode": "305170P2",
       "price": "39.05 USD",
       "averageRating": "4.7",
-      "ratingCount": "964",
-      "reviewCount": "964"
+      "ratingCount": "966",
+      "reviewCount": "966"
     },
     {
       "productCode": "92136P34",
       "price": "156.60 USD",
       "averageRating": "4.9",
-      "ratingCount": "5037",
-      "reviewCount": "5037"
+      "ratingCount": "5050",
+      "reviewCount": "5050"
     },
     {
       "productCode": "30791P157",
       "price": "74.48 USD",
       "averageRating": "4.9",
-      "ratingCount": "1258",
-      "reviewCount": "1258"
+      "ratingCount": "1261",
+      "reviewCount": "1261"
     },
     {
       "productCode": "33215P1",
@@ -6901,8 +6901,8 @@
       "productCode": "130384P1",
       "price": "533.85 USD",
       "averageRating": "4.9",
-      "ratingCount": "2918",
-      "reviewCount": "2918"
+      "ratingCount": "2925",
+      "reviewCount": "2925"
     },
     {
       "productCode": "65053P9",
@@ -6915,8 +6915,8 @@
       "productCode": "40436P1",
       "price": "1281.24 USD",
       "averageRating": "5.0",
-      "ratingCount": "409",
-      "reviewCount": "409"
+      "ratingCount": "410",
+      "reviewCount": "410"
     },
     {
       "productCode": "40436P7",
@@ -6936,15 +6936,15 @@
       "productCode": "319176P1",
       "price": "132.48 USD",
       "averageRating": "4.6",
-      "ratingCount": "186",
-      "reviewCount": "186"
+      "ratingCount": "187",
+      "reviewCount": "187"
     },
     {
       "productCode": "92136P55",
       "price": "156.60 USD",
       "averageRating": "4.9",
-      "ratingCount": "1785",
-      "reviewCount": "1785"
+      "ratingCount": "1786",
+      "reviewCount": "1786"
     },
     {
       "productCode": "92136P37",
@@ -6964,15 +6964,15 @@
       "productCode": "21490P11",
       "price": "150 USD",
       "averageRating": "4.9",
-      "ratingCount": "471",
-      "reviewCount": "471"
+      "ratingCount": "473",
+      "reviewCount": "473"
     },
     {
       "productCode": "285124P1",
       "price": "192.19 USD",
       "averageRating": "5.0",
-      "ratingCount": "1479",
-      "reviewCount": "1479"
+      "ratingCount": "1482",
+      "reviewCount": "1482"
     },
     {
       "productCode": "5924KYOCUSTOM_FULL",
@@ -6992,15 +6992,15 @@
       "productCode": "374249P4",
       "price": "337.59 USD",
       "averageRating": "5.0",
-      "ratingCount": "92",
-      "reviewCount": "92"
+      "ratingCount": "93",
+      "reviewCount": "93"
     },
     {
       "productCode": "103013P3",
       "price": "181.28 USD",
       "averageRating": "5.0",
-      "ratingCount": "601",
-      "reviewCount": "601"
+      "ratingCount": "602",
+      "reviewCount": "602"
     },
     {
       "productCode": "38922P3",
@@ -7013,8 +7013,8 @@
       "productCode": "63670P28",
       "price": "61.06 USD",
       "averageRating": "5.0",
-      "ratingCount": "2037",
-      "reviewCount": "2037"
+      "ratingCount": "2044",
+      "reviewCount": "2044"
     },
     {
       "productCode": "92281P2",
@@ -7027,8 +7027,8 @@
       "productCode": "293458P17",
       "price": "55.05 USD",
       "averageRating": "4.8",
-      "ratingCount": "165",
-      "reviewCount": "165"
+      "ratingCount": "166",
+      "reviewCount": "166"
     },
     {
       "productCode": "5522662P20",
@@ -7048,8 +7048,8 @@
       "productCode": "18897P6",
       "price": "207.20 USD",
       "averageRating": "4.8",
-      "ratingCount": "590",
-      "reviewCount": "590"
+      "ratingCount": "591",
+      "reviewCount": "591"
     },
     {
       "productCode": "36435P43",
@@ -7083,15 +7083,15 @@
       "productCode": "198444P1",
       "price": "38.37 USD",
       "averageRating": "5.0",
-      "ratingCount": "874",
-      "reviewCount": "874"
+      "ratingCount": "875",
+      "reviewCount": "875"
     },
     {
       "productCode": "112650P5",
       "price": "36.44 USD",
       "averageRating": "4.7",
-      "ratingCount": "6962",
-      "reviewCount": "6962"
+      "ratingCount": "7000",
+      "reviewCount": "7000"
     },
     {
       "productCode": "6924BKKGHTB07",
@@ -7104,15 +7104,15 @@
       "productCode": "8374P24",
       "price": "30.70 USD",
       "averageRating": "4.5",
-      "ratingCount": "4608",
-      "reviewCount": "4608"
+      "ratingCount": "4626",
+      "reviewCount": "4626"
     },
     {
       "productCode": "203208P12",
       "price": "249.39 USD",
       "averageRating": "4.7",
-      "ratingCount": "512",
-      "reviewCount": "512"
+      "ratingCount": "514",
+      "reviewCount": "514"
     },
     {
       "productCode": "30791P719",
@@ -7132,8 +7132,8 @@
       "productCode": "223757P4",
       "price": "148 USD",
       "averageRating": "5.0",
-      "ratingCount": "987",
-      "reviewCount": "987"
+      "ratingCount": "992",
+      "reviewCount": "992"
     },
     {
       "productCode": "102132P3",
@@ -7160,8 +7160,8 @@
       "productCode": "45610P13",
       "price": "87.36 USD",
       "averageRating": "4.9",
-      "ratingCount": "3100",
-      "reviewCount": "3100"
+      "ratingCount": "3128",
+      "reviewCount": "3128"
     },
     {
       "productCode": "5570MGK",
@@ -7188,29 +7188,29 @@
       "productCode": "57811P2",
       "price": "47.01 USD",
       "averageRating": "4.9",
-      "ratingCount": "601",
-      "reviewCount": "601"
+      "ratingCount": "603",
+      "reviewCount": "603"
     },
     {
       "productCode": "86621P5",
       "price": "100 USD",
       "averageRating": "5.0",
-      "ratingCount": "17836",
-      "reviewCount": "17836"
+      "ratingCount": "17851",
+      "reviewCount": "17851"
     },
     {
       "productCode": "86621P2",
       "price": "105 USD",
       "averageRating": "5.0",
-      "ratingCount": "3951",
-      "reviewCount": "3951"
+      "ratingCount": "3952",
+      "reviewCount": "3952"
     },
     {
       "productCode": "86621P3",
       "price": "100 USD",
       "averageRating": "5.0",
-      "ratingCount": "2282",
-      "reviewCount": "2282"
+      "ratingCount": "2286",
+      "reviewCount": "2286"
     },
     {
       "productCode": "60357P25",
@@ -7244,8 +7244,8 @@
       "productCode": "416971P1",
       "price": "39.47 USD",
       "averageRating": "5.0",
-      "ratingCount": "645",
-      "reviewCount": "645"
+      "ratingCount": "646",
+      "reviewCount": "646"
     },
     {
       "productCode": "52577P9",
@@ -7265,36 +7265,36 @@
       "productCode": "117975P5",
       "price": "41.80 USD",
       "averageRating": "4.9",
-      "ratingCount": "1241",
-      "reviewCount": "1241"
+      "ratingCount": "1242",
+      "reviewCount": "1242"
     },
     {
       "productCode": "66791P20",
       "price": "25.87 USD",
       "averageRating": "4.9",
-      "ratingCount": "663",
-      "reviewCount": "663"
+      "ratingCount": "665",
+      "reviewCount": "665"
     },
     {
       "productCode": "42053P19",
       "price": "230 USD",
       "averageRating": "5.0",
-      "ratingCount": "452",
-      "reviewCount": "452"
+      "ratingCount": "454",
+      "reviewCount": "454"
     },
     {
       "productCode": "6780P36",
       "price": "240 USD",
       "averageRating": "5.0",
-      "ratingCount": "680",
-      "reviewCount": "680"
+      "ratingCount": "682",
+      "reviewCount": "682"
     },
     {
       "productCode": "470724P1",
       "price": "130 USD",
       "averageRating": "5.0",
-      "ratingCount": "170",
-      "reviewCount": "170"
+      "ratingCount": "171",
+      "reviewCount": "171"
     },
     {
       "productCode": "11214P21",
@@ -7307,29 +7307,29 @@
       "productCode": "6780CITY_FULLDAY",
       "price": "80 USD",
       "averageRating": "4.9",
-      "ratingCount": "5187",
-      "reviewCount": "5187"
+      "ratingCount": "5214",
+      "reviewCount": "5214"
     },
     {
       "productCode": "6780P26",
       "price": "79 USD",
       "averageRating": "4.9",
-      "ratingCount": "319",
-      "reviewCount": "319"
+      "ratingCount": "324",
+      "reviewCount": "324"
     },
     {
       "productCode": "30023P9",
       "price": "43.66 USD",
       "averageRating": "4.8",
-      "ratingCount": "99",
-      "reviewCount": "99"
+      "ratingCount": "100",
+      "reviewCount": "100"
     },
     {
       "productCode": "42053P14",
       "price": "53 USD",
       "averageRating": "5.0",
-      "ratingCount": "921",
-      "reviewCount": "921"
+      "ratingCount": "922",
+      "reviewCount": "922"
     },
     {
       "productCode": "48881P11",
@@ -7342,8 +7342,8 @@
       "productCode": "55262P2",
       "price": "91.89 USD",
       "averageRating": "4.9",
-      "ratingCount": "1401",
-      "reviewCount": "1401"
+      "ratingCount": "1402",
+      "reviewCount": "1402"
     },
     {
       "productCode": "48881P82",
@@ -7363,8 +7363,8 @@
       "productCode": "121170P1",
       "price": "91 USD",
       "averageRating": "5.0",
-      "ratingCount": "1135",
-      "reviewCount": "1135"
+      "ratingCount": "1138",
+      "reviewCount": "1138"
     },
     {
       "productCode": "359901P1",
@@ -7384,8 +7384,8 @@
       "productCode": "47013P23",
       "price": "45 USD",
       "averageRating": "4.9",
-      "ratingCount": "244",
-      "reviewCount": "244"
+      "ratingCount": "247",
+      "reviewCount": "247"
     },
     {
       "productCode": "92136P44",
@@ -7398,8 +7398,8 @@
       "productCode": "92136P45",
       "price": "106.77 USD",
       "averageRating": "4.8",
-      "ratingCount": "422",
-      "reviewCount": "422"
+      "ratingCount": "423",
+      "reviewCount": "423"
     },
     {
       "productCode": "30791P615",
@@ -7419,29 +7419,29 @@
       "productCode": "425662P3",
       "price": "93.38 USD",
       "averageRating": "5.0",
-      "ratingCount": "4182",
-      "reviewCount": "4182"
+      "ratingCount": "4204",
+      "reviewCount": "4204"
     },
     {
       "productCode": "130036P2",
       "price": "92.94 USD",
       "averageRating": "4.9",
-      "ratingCount": "4596",
-      "reviewCount": "4596"
+      "ratingCount": "4640",
+      "reviewCount": "4640"
     },
     {
       "productCode": "62558P5",
       "price": "117.45 USD",
       "averageRating": "4.9",
-      "ratingCount": "1167",
-      "reviewCount": "1167"
+      "ratingCount": "1169",
+      "reviewCount": "1169"
     },
     {
       "productCode": "63670P21",
       "price": "110.71 USD",
       "averageRating": "4.8",
-      "ratingCount": "1186",
-      "reviewCount": "1186"
+      "ratingCount": "1190",
+      "reviewCount": "1190"
     },
     {
       "productCode": "62558P2",
@@ -7468,8 +7468,8 @@
       "productCode": "218199P1",
       "price": "83.67 USD",
       "averageRating": "4.9",
-      "ratingCount": "136",
-      "reviewCount": "136"
+      "ratingCount": "137",
+      "reviewCount": "137"
     },
     {
       "productCode": "22288P1",
@@ -7482,15 +7482,15 @@
       "productCode": "425662P2",
       "price": "90.64 USD",
       "averageRating": "5.0",
-      "ratingCount": "1353",
-      "reviewCount": "1353"
+      "ratingCount": "1360",
+      "reviewCount": "1360"
     },
     {
       "productCode": "63670P11",
       "price": "49 USD",
       "averageRating": "4.9",
-      "ratingCount": "693",
-      "reviewCount": "693"
+      "ratingCount": "694",
+      "reviewCount": "694"
     },
     {
       "productCode": "130036P1",
@@ -7517,8 +7517,8 @@
       "productCode": "394526P1",
       "price": "79 USD",
       "averageRating": "4.9",
-      "ratingCount": "233",
-      "reviewCount": "233"
+      "ratingCount": "235",
+      "reviewCount": "235"
     },
     {
       "productCode": "427786P5",
@@ -7538,8 +7538,8 @@
       "productCode": "6793P35",
       "price": "27.04 USD",
       "averageRating": "4.5",
-      "ratingCount": "206",
-      "reviewCount": "206"
+      "ratingCount": "208",
+      "reviewCount": "208"
     },
     {
       "productCode": "3378WHALE",
@@ -7559,15 +7559,15 @@
       "productCode": "24058P1",
       "price": "62.44 USD",
       "averageRating": "4.7",
-      "ratingCount": "1796",
-      "reviewCount": "1796"
+      "ratingCount": "1800",
+      "reviewCount": "1800"
     },
     {
       "productCode": "22584P1",
       "price": "162.21 USD",
       "averageRating": "4.9",
-      "ratingCount": "10500",
-      "reviewCount": "10500"
+      "ratingCount": "10568",
+      "reviewCount": "10568"
     },
     {
       "productCode": "156795P5",
@@ -7580,22 +7580,22 @@
       "productCode": "14172P3",
       "price": "257.33 USD",
       "averageRating": "4.9",
-      "ratingCount": "146",
-      "reviewCount": "146"
+      "ratingCount": "148",
+      "reviewCount": "148"
     },
     {
       "productCode": "392485P1",
       "price": "143.38 USD",
       "averageRating": "4.8",
-      "ratingCount": "293",
-      "reviewCount": "293"
+      "ratingCount": "299",
+      "reviewCount": "299"
     },
     {
       "productCode": "3293SYDHARBOUR",
       "price": "162.87 USD",
       "averageRating": "4.8",
-      "ratingCount": "699",
-      "reviewCount": "699"
+      "ratingCount": "702",
+      "reviewCount": "702"
     },
     {
       "productCode": "6770P22",
@@ -7650,8 +7650,8 @@
       "productCode": "5951P10",
       "price": "43 USD",
       "averageRating": "4.7",
-      "ratingCount": "918",
-      "reviewCount": "918"
+      "ratingCount": "925",
+      "reviewCount": "925"
     },
     {
       "productCode": "6912BEER",
@@ -7664,8 +7664,8 @@
       "productCode": "3378GOLD",
       "price": "171 USD",
       "averageRating": "4.4",
-      "ratingCount": "180",
-      "reviewCount": "180"
+      "ratingCount": "181",
+      "reviewCount": "181"
     },
     {
       "productCode": "3253P11",
@@ -7685,15 +7685,15 @@
       "productCode": "22448P1",
       "price": "212.96 USD",
       "averageRating": "4.6",
-      "ratingCount": "875",
-      "reviewCount": "875"
+      "ratingCount": "877",
+      "reviewCount": "877"
     },
     {
       "productCode": "76865P1",
       "price": "162.21 USD",
       "averageRating": "4.8",
-      "ratingCount": "432",
-      "reviewCount": "432"
+      "ratingCount": "435",
+      "reviewCount": "435"
     },
     {
       "productCode": "5364FREE",
@@ -7706,22 +7706,22 @@
       "productCode": "2845MIC_C",
       "price": "179.80 USD",
       "averageRating": "4.5",
-      "ratingCount": "177",
-      "reviewCount": "177"
+      "ratingCount": "178",
+      "reviewCount": "178"
     },
     {
       "productCode": "5641FITZROY",
       "price": "65.15 USD",
       "averageRating": "4.2",
-      "ratingCount": "717",
-      "reviewCount": "717"
+      "ratingCount": "718",
+      "reviewCount": "718"
     },
     {
       "productCode": "2570CTR",
       "price": "192.24 USD",
       "averageRating": "4.7",
-      "ratingCount": "962",
-      "reviewCount": "962"
+      "ratingCount": "966",
+      "reviewCount": "966"
     },
     {
       "productCode": "611960119T1",
@@ -7748,8 +7748,8 @@
       "productCode": "42277P10",
       "price": "190.61 USD",
       "averageRating": "4.8",
-      "ratingCount": "185",
-      "reviewCount": "185"
+      "ratingCount": "187",
+      "reviewCount": "187"
     },
     {
       "productCode": "2570KURANDA",
@@ -7776,15 +7776,15 @@
       "productCode": "76369P1",
       "price": "120.07 USD",
       "averageRating": "4.9",
-      "ratingCount": "1598",
-      "reviewCount": "1598"
+      "ratingCount": "1609",
+      "reviewCount": "1609"
     },
     {
       "productCode": "460492P1",
       "price": "115.32 USD",
       "averageRating": "5.0",
-      "ratingCount": "375",
-      "reviewCount": "375"
+      "ratingCount": "376",
+      "reviewCount": "376"
     },
     {
       "productCode": "5762P6",
@@ -7797,22 +7797,22 @@
       "productCode": "58045P5",
       "price": "133.48 USD",
       "averageRating": "4.9",
-      "ratingCount": "167",
-      "reviewCount": "167"
+      "ratingCount": "171",
+      "reviewCount": "171"
     },
     {
       "productCode": "87033P3",
       "price": "138.30 USD",
       "averageRating": "4.9",
-      "ratingCount": "232",
-      "reviewCount": "232"
+      "ratingCount": "233",
+      "reviewCount": "233"
     },
     {
       "productCode": "2264P24",
       "price": "163.70 USD",
       "averageRating": "4.3",
-      "ratingCount": "123",
-      "reviewCount": "123"
+      "ratingCount": "124",
+      "reviewCount": "124"
     },
     {
       "productCode": "3910GS76",
@@ -7825,15 +7825,15 @@
       "productCode": "3287_ZQN",
       "price": "186.62 USD",
       "averageRating": "4.9",
-      "ratingCount": "2715",
-      "reviewCount": "2715"
+      "ratingCount": "2716",
+      "reviewCount": "2716"
     },
     {
       "productCode": "5627WILDERNESS",
       "price": "187.14 USD",
       "averageRating": "4.8",
-      "ratingCount": "620",
-      "reviewCount": "620"
+      "ratingCount": "621",
+      "reviewCount": "621"
     },
     {
       "productCode": "43964P1",
@@ -7867,8 +7867,8 @@
       "productCode": "3181GOWEST1",
       "price": "97.94 USD",
       "averageRating": "4.9",
-      "ratingCount": "7177",
-      "reviewCount": "7177"
+      "ratingCount": "7187",
+      "reviewCount": "7187"
     },
     {
       "productCode": "39651P1",
@@ -7881,22 +7881,22 @@
       "productCode": "3181P7",
       "price": "104.51 USD",
       "averageRating": "4.9",
-      "ratingCount": "1311",
-      "reviewCount": "1311"
+      "ratingCount": "1315",
+      "reviewCount": "1315"
     },
     {
       "productCode": "5706M2",
       "price": "159.68 USD",
       "averageRating": "4.8",
-      "ratingCount": "325",
-      "reviewCount": "325"
+      "ratingCount": "328",
+      "reviewCount": "328"
     },
     {
       "productCode": "478616P1",
       "price": "90.29 USD",
       "averageRating": "4.9",
-      "ratingCount": "2146",
-      "reviewCount": "2146"
+      "ratingCount": "2197",
+      "reviewCount": "2197"
     },
     {
       "productCode": "6770TOUR4",
@@ -7909,22 +7909,22 @@
       "productCode": "3127YARRA",
       "price": "322.61 USD",
       "averageRating": "4.9",
-      "ratingCount": "544",
-      "reviewCount": "544"
+      "ratingCount": "546",
+      "reviewCount": "546"
     },
     {
       "productCode": "13938P1",
       "price": "188.90 USD",
       "averageRating": "5.0",
-      "ratingCount": "667",
-      "reviewCount": "667"
+      "ratingCount": "668",
+      "reviewCount": "668"
     },
     {
       "productCode": "108928P13",
       "price": "86.64 USD",
       "averageRating": "4.7",
-      "ratingCount": "1110",
-      "reviewCount": "1110"
+      "ratingCount": "1112",
+      "reviewCount": "1112"
     },
     {
       "productCode": "179363P2",
