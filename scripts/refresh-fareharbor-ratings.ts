@@ -19,7 +19,11 @@ export function parseRating(product: Product, body: unknown, previous?: SavedRat
   }
 
   const google = ratings.google_reviews ?? ratings.googleReviews;
-  if (ratings.tripadvisor == null && google == null) return null;
+  // Some operators return only cache metadata even when the widget has no reviews.
+  const metadataOnly = (value: unknown) =>
+    value == null || (typeof value === "object" && !Array.isArray(value) &&
+      Object.keys(value).every(key => key === "cached_at" || key === "cachedAt"));
+  if (metadataOnly(ratings.tripadvisor) && metadataOnly(google)) return null;
   for (const provider of ["TripAdvisor", "Google"] as const) {
     const data = object(provider === "TripAdvisor" ? ratings.tripadvisor : google);
     const count = provider === "TripAdvisor"
@@ -31,8 +35,14 @@ export function parseRating(product: Product, body: unknown, previous?: SavedRat
     const cached = data.cached_at ?? data.cachedAt;
     const time = cached == null ? Date.now() : Date.parse(String(cached));
     if (!Number.isFinite(time) || time > Date.now() + 300000) throw new Error("Invalid source date");
-    if (previous && time < Date.parse(previous.asOf)) throw new Error("Stale supplier cache");
-    return { provider, ratingValue: Number(pair.ratingValue.toFixed(1)), reviewCount: count,
+    const ratingValue = Number(pair.ratingValue.toFixed(1));
+    // A cache timestamp can precede a manual widget observation of the same pair.
+    // Confirm that match without letting older, conflicting data replace it.
+    if (previous && time < Date.parse(previous.asOf) &&
+        (previous.provider !== provider || previous.ratingValue !== ratingValue || previous.reviewCount !== count)) {
+      throw new Error(`Stale supplier cache (${provider} ${ratingValue}, ${count} reviews, ${cached})`);
+    }
+    return { provider, ratingValue, reviewCount: count,
       source: "ratings-api", asOf: new Date(time).toISOString() };
   }
   throw new Error("Incomplete provider rating");
@@ -100,6 +110,8 @@ async function main() {
   writeFileSync("fareharbor-rating-report.json", JSON.stringify(report, null, 2) + "\n");
   const { verifiedRatings, errors, ...summary } = report;
   console.log("FareHarbor ratings", summary);
+  const sentinel = "yachtamerica/34415";
+  console.log("Whale Watching 34415 verification", verifiedRatings[sentinel] ?? errors[sentinel] ?? "unrated");
   if (report.failed) console.warn("Preserved existing data on failures", Object.entries(errors).slice(0, 10));
   const rated = products.filter(p => p.aggregateRating).length;
   if (!report.verified || report.failed > products.length * 0.2 || report.preserved > rated * 0.2) {
