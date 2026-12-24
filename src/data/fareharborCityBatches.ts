@@ -1,3 +1,4 @@
+import { withCurrentRating } from "./fareharborRatings";
 import {
   fareHarborLeadToGoldProofProducts,
   type FareHarborProofProduct,
@@ -78,7 +79,7 @@ export const fareHarborCityBatches: readonly (readonly FareHarborProofProduct[])
   ];
 
 export const fareHarborMigratedProducts: FareHarborProofProduct[] =
-  fareHarborCityBatches.flat();
+  fareHarborCityBatches.flat().map(product => withCurrentRating(product));
 
 export const getFareHarborBostonLegacyProducts = (): FareHarborProofProduct[] =>
   fareHarborBostonLegacyProducts;

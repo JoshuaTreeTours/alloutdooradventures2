@@ -1,0 +1,77 @@
+name: Refresh Engine6 FareHarbor Ratings
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Monday 12:17 AM PST / 1:17 AM PDT, separate from the Viator run.
+    - cron: "17 8 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-fareharbor-ratings.yml"
+      - "scripts/*fareharbor-rating*.ts"
+      - "src/data/fareharborRatings.ts"
+      - "src/data/fareharborCityBatches.ts"
+  pull_request:
+    paths:
+      - ".github/workflows/refresh-fareharbor-ratings.yml"
+      - "scripts/*fareharbor-rating*.ts"
+      - "src/data/fareharborRatings.ts"
+      - "src/data/fareharborCityBatches.ts"
+      - "data/fareharbor-ratings.json"
+
+permissions:
+  contents: read
+
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - run: npx tsx scripts/test-fareharbor-ratings.ts
+      - run: npx tsx scripts/check-fareharbor-rating-parity.ts
+
+  refresh:
+    needs: parity
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    concurrency: fareharbor-rating-refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - name: Refresh supplier rating pairs
+        run: npx tsx scripts/refresh-fareharbor-ratings.ts
+      - name: Compare supplier data with Engine6 and Product schema
+        run: npx tsx scripts/check-fareharbor-rating-parity.ts fareharbor-rating-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fareharbor-rating-report
+          path: fareharbor-rating-report.json
+          if-no-files-found: warn
+      - name: Publish changed website ratings only
+        run: |
+          if git diff --quiet -- data/fareharbor-ratings.json; then
+            echo "No rating changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fareharbor-ratings.json
+          git commit -m "Refresh Engine6 FareHarbor ratings"
+          git push origin HEAD:main
