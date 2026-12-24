@@ -53,3 +53,20 @@ test("a product with no reviews stays unrated", async () => {
   assert.equal(result.report.unrated, 1);
   assert.deepEqual(result.next, {});
 });
+
+test("cache-only providers are unrated, but cannot erase a prior rating", async () => {
+  const metadata = { ratings: { item, google_reviews: { cached_at: google.cached_at } } };
+  assert.equal(parseRating(product, metadata), null);
+  const { report, next } = await refreshRatings([product], { [key]: saved }, async () => metadata);
+  assert.equal(report.preserved, 1);
+  assert.equal(next[key], saved);
+});
+
+test("an older cache confirms an identical pair without backdating the saved observation", async () => {
+  const earlier = { ...google, cached_at: "2024-12-22", user_ratings_total: 489 };
+  const { report, next } = await refreshRatings([product], { [key]: saved }, async () =>
+    ({ ratings: { item, google_reviews: earlier } }));
+  assert.equal(report.verified, 1);
+  assert.equal(report.changed, 0);
+  assert.equal(next[key], saved);
+});
