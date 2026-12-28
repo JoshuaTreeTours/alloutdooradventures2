@@ -9,9 +9,9 @@
   "countryboymine/145208": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 1268,
+    "reviewCount": 1273,
     "source": "ratings-api",
-    "asOf": "2026-12-19T03:24:43.000Z"
+    "asOf": "2026-12-26T03:28:58.000Z"
   },
   "mauisunriders/181765": {
     "provider": "Google",
@@ -30,9 +30,9 @@
   "epicpaddleadventures/333279": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 4884,
+    "reviewCount": 4894,
     "source": "ratings-api",
-    "asOf": "2026-12-20T16:32:05.000Z"
+    "asOf": "2026-12-27T18:40:51.000Z"
   },
   "boston-sailing/26483": {
     "provider": "TripAdvisor",
@@ -366,23 +366,23 @@
   "libertyfleet/130702": {
     "provider": "Google",
     "ratingValue": 4.4,
-    "reviewCount": 29312,
+    "reviewCount": 29335,
     "source": "ratings-api",
-    "asOf": "2026-12-20T12:22:09.000Z"
+    "asOf": "2026-12-27T15:09:50.000Z"
   },
   "libertyfleet/80573": {
     "provider": "Google",
     "ratingValue": 4.4,
-    "reviewCount": 29312,
+    "reviewCount": 29335,
     "source": "ratings-api",
-    "asOf": "2026-12-20T12:22:09.000Z"
+    "asOf": "2026-12-27T15:09:50.000Z"
   },
   "libertyfleet/80585": {
     "provider": "Google",
     "ratingValue": 4.4,
-    "reviewCount": 29312,
+    "reviewCount": 29335,
     "source": "ratings-api",
-    "asOf": "2026-12-20T12:22:09.000Z"
+    "asOf": "2026-12-27T15:09:50.000Z"
   },
   "massbaylines/512328": {
     "provider": "Google",
@@ -471,9 +471,9 @@
   "roweswharfwatertransport/408909": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 456,
+    "reviewCount": 457,
     "source": "ratings-api",
-    "asOf": "2026-12-21T00:58:48.000Z"
+    "asOf": "2026-12-28T01:42:15.000Z"
   },
   "urbanadventours/27344": {
     "provider": "TripAdvisor",
@@ -555,9 +555,9 @@
   "chicagomuseumtours/520236": {
     "provider": "TripAdvisor",
     "ratingValue": 5,
-    "reviewCount": 755,
+    "reviewCount": 758,
     "source": "ratings-api",
-    "asOf": "2026-12-19T04:40:11.000Z"
+    "asOf": "2026-12-26T14:39:49.000Z"
   },
   "divaroyale/346958": {
     "provider": "Google",
@@ -618,9 +618,9 @@
   "hollywoodbustoursla/333382": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 10534,
+    "reviewCount": 10578,
     "source": "ratings-api",
-    "asOf": "2026-12-20T16:40:36.000Z"
+    "asOf": "2026-12-27T16:41:46.000Z"
   },
   "bigbluephotoexpeditions/567520": {
     "provider": "Google",
@@ -639,9 +639,9 @@
   "gonewhalewatching/173008": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 618,
+    "reviewCount": 619,
     "source": "ratings-api",
-    "asOf": "2026-12-21T00:42:29.000Z"
+    "asOf": "2026-12-28T01:00:13.000Z"
   },
   "paradisepointsandiego/182052": {
     "provider": "TripAdvisor",
@@ -653,51 +653,51 @@
   "sailsandiego/503300": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sailsandiego/503302": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sailsandiego/503336": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sailsandiego/503348": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sailsandiego/516807": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sailsandiego/516845": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sailsandiego/561192": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 906,
+    "reviewCount": 909,
     "source": "ratings-api",
-    "asOf": "2026-12-21T10:47:15.000Z"
+    "asOf": "2026-12-28T16:06:56.000Z"
   },
   "sdbeerwinetours/143288": {
     "provider": "Google",
@@ -723,58 +723,58 @@
   "triton-charters/257108": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/320733": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/467066": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/673429": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/673432": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/673433": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/673434": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "triton-charters/673435": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2757,
+    "reviewCount": 2762,
     "source": "ratings-api",
-    "asOf": "2026-12-20T20:41:38.000Z"
+    "asOf": "2026-12-27T20:43:30.000Z"
   },
   "unlimitedbiking/394598": {
     "provider": "TripAdvisor",
@@ -807,9 +807,9 @@
   "wildpacificwhalewatch/639191": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 479,
+    "reviewCount": 486,
     "source": "ratings-api",
-    "asOf": "2026-12-21T06:35:38.000Z"
+    "asOf": "2026-12-28T06:41:03.000Z"
   },
   "baycitybike/10199": {
     "provider": "TripAdvisor",
@@ -989,16 +989,16 @@
   "305toursandrentals/266593": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 238,
+    "reviewCount": 241,
     "source": "ratings-api",
-    "asOf": "2026-12-18T17:28:07.000Z"
+    "asOf": "2026-12-25T18:51:29.000Z"
   },
   "305toursandrentals/266597": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 238,
+    "reviewCount": 241,
     "source": "ratings-api",
-    "asOf": "2026-12-18T17:28:07.000Z"
+    "asOf": "2026-12-25T18:51:29.000Z"
   },
   "bobbysbikehike/575606": {
     "provider": "TripAdvisor",
@@ -1010,23 +1010,23 @@
   "southfloridatrikketours/107989": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2483,
+    "reviewCount": 2494,
     "source": "ratings-api",
-    "asOf": "2026-12-20T05:15:54.000Z"
+    "asOf": "2026-12-27T05:37:09.000Z"
   },
   "southfloridatrikketours/117385": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2483,
+    "reviewCount": 2494,
     "source": "ratings-api",
-    "asOf": "2026-12-20T05:15:54.000Z"
+    "asOf": "2026-12-27T05:37:09.000Z"
   },
   "southfloridatrikketours/297478": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 2483,
+    "reviewCount": 2494,
     "source": "ratings-api",
-    "asOf": "2026-12-20T05:15:54.000Z"
+    "asOf": "2026-12-27T05:37:09.000Z"
   },
   "us2u/176702": {
     "provider": "TripAdvisor",
@@ -1052,9 +1052,9 @@
   "keywestfishing-charters/104492": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 1063,
+    "reviewCount": 1070,
     "source": "ratings-api",
-    "asOf": "2026-12-21T15:09:27.000Z"
+    "asOf": "2026-12-28T16:07:27.000Z"
   },
   "saltysandbars/417200": {
     "provider": "Google",
@@ -1094,9 +1094,9 @@
   "floridaadventuresandrentals/44245": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "marcoecotours/464256": {
     "provider": "Google",
@@ -1115,72 +1115,72 @@
   "floridaadventuresandrentals/128312": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/154092": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/44195": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/44212": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/44214": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/49231": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/525862": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/525864": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/525865": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "floridaadventuresandrentals/76676": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 1576,
+    "reviewCount": 1582,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:26:59.000Z"
+    "asOf": "2026-12-28T02:47:06.000Z"
   },
   "alohahawaiitours/141477": {
     "provider": "TripAdvisor",
@@ -1199,23 +1199,23 @@
   "andyoucreations/201636": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 1945,
+    "reviewCount": 1958,
     "source": "ratings-api",
-    "asOf": "2026-12-20T19:06:34.000Z"
+    "asOf": "2026-12-27T19:10:10.000Z"
   },
   "andyoucreations/334772": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 1945,
+    "reviewCount": 1958,
     "source": "ratings-api",
-    "asOf": "2026-12-20T19:06:34.000Z"
+    "asOf": "2026-12-27T19:10:10.000Z"
   },
   "andyoucreations/368817": {
     "provider": "Google",
     "ratingValue": 4.9,
-    "reviewCount": 1945,
+    "reviewCount": 1958,
     "source": "ratings-api",
-    "asOf": "2026-12-20T19:06:34.000Z"
+    "asOf": "2026-12-27T19:10:10.000Z"
   },
   "bikehawaii/547932": {
     "provider": "TripAdvisor",
@@ -1290,37 +1290,37 @@
   "livingoceanscuba/284519": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 9821,
+    "reviewCount": 9958,
     "source": "ratings-api",
-    "asOf": "2026-12-20T17:56:49.000Z"
+    "asOf": "2026-12-27T17:57:12.000Z"
   },
   "livingoceanscuba/323935": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 9821,
+    "reviewCount": 9958,
     "source": "ratings-api",
-    "asOf": "2026-12-20T17:56:49.000Z"
+    "asOf": "2026-12-27T17:57:12.000Z"
   },
   "livingoceanscuba/494462": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 9821,
+    "reviewCount": 9958,
     "source": "ratings-api",
-    "asOf": "2026-12-20T17:56:49.000Z"
+    "asOf": "2026-12-27T17:57:12.000Z"
   },
   "pinksailswaikiki/110203": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 5693,
+    "reviewCount": 5739,
     "source": "ratings-api",
-    "asOf": "2026-12-21T14:34:26.000Z"
+    "asOf": "2026-12-28T15:26:21.000Z"
   },
   "pinksailswaikiki/80660": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 5693,
+    "reviewCount": 5739,
     "source": "ratings-api",
-    "asOf": "2026-12-21T14:34:26.000Z"
+    "asOf": "2026-12-28T15:26:21.000Z"
   },
   "xtreme/247": {
     "provider": "TripAdvisor",
@@ -1332,23 +1332,23 @@
   "bodyglove/397613": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 3841,
+    "reviewCount": 3889,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:10:58.000Z"
+    "asOf": "2026-12-28T02:12:25.000Z"
   },
   "bodyglove/409": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 3841,
+    "reviewCount": 3889,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:10:58.000Z"
+    "asOf": "2026-12-28T02:12:25.000Z"
   },
   "bodyglove/445942": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 3841,
+    "reviewCount": 3889,
     "source": "ratings-api",
-    "asOf": "2026-12-21T02:10:58.000Z"
+    "asOf": "2026-12-28T02:12:25.000Z"
   },
   "coralreef/204214": {
     "provider": "Google",
@@ -1367,30 +1367,30 @@
   "dolphindiscoveries/4527": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 1250,
+    "reviewCount": 1271,
     "source": "ratings-api",
-    "asOf": "2026-12-21T05:15:15.000Z"
+    "asOf": "2026-12-28T05:21:24.000Z"
   },
   "dolphindiscoveries/716": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 1250,
+    "reviewCount": 1271,
     "source": "ratings-api",
-    "asOf": "2026-12-21T05:15:15.000Z"
+    "asOf": "2026-12-28T05:21:24.000Z"
   },
   "hawaiiislandandoceantours/159432": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 3503,
+    "reviewCount": 3510,
     "source": "ratings-api",
-    "asOf": "2026-12-20T21:37:51.000Z"
+    "asOf": "2026-12-27T21:42:01.000Z"
   },
   "hawaiiislandandoceantours/2665": {
     "provider": "Google",
     "ratingValue": 4.8,
-    "reviewCount": 3503,
+    "reviewCount": 3510,
     "source": "ratings-api",
-    "asOf": "2026-12-20T21:37:51.000Z"
+    "asOf": "2026-12-27T21:42:01.000Z"
   },
   "konacloudforest/405011": {
     "provider": "TripAdvisor",
@@ -1402,23 +1402,23 @@
   "konahonudivers/95023": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 7961,
+    "reviewCount": 7985,
     "source": "ratings-api",
-    "asOf": "2026-12-20T21:21:07.000Z"
+    "asOf": "2026-12-27T21:22:38.000Z"
   },
   "konahonudivers/95025": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 7961,
+    "reviewCount": 7985,
     "source": "ratings-api",
-    "asOf": "2026-12-20T21:21:07.000Z"
+    "asOf": "2026-12-27T21:22:38.000Z"
   },
   "konahonudivers/95265": {
     "provider": "Google",
     "ratingValue": 5,
-    "reviewCount": 7961,
+    "reviewCount": 7985,
     "source": "ratings-api",
-    "asOf": "2026-12-20T21:21:07.000Z"
+    "asOf": "2026-12-27T21:22:38.000Z"
   },
   "konasnorkelandsail/671": {
     "provider": "Google",
