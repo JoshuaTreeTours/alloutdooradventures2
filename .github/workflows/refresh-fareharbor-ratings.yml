@@ -5,6 +5,9 @@ on:
   schedule:
     # Monday 12:17 AM PST / 1:17 AM PDT, separate from the Viator run.
     - cron: "17 8 * * 1"
+    # Recovery check every day, including Monday. Runs the full refresh only
+    # if this week has no verified successful production refresh.
+    - cron: "43 11 * * *"
   push:
     branches: [main]
     paths:
@@ -23,8 +26,67 @@ on:
 permissions:
   contents: read
 
+# Serialize main refreshes through publication verification; PR checks stay independent.
+concurrency:
+  group: fareharbor-ratings-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Require a completed production refresh each week
+        id: check
+        uses: actions/github-script@v7
+        with:
+          script: |
+            // Manual dispatches, main pushes and PR parity tests always run.
+            if (context.eventName !== 'schedule') {
+              core.setOutput('should_run', 'true');
+              return;
+            }
+            // The weekly window begins at the primary Monday 08:17 UTC trigger.
+            const now = new Date();
+            const start = new Date(now);
+            start.setUTCDate(start.getUTCDate() - (start.getUTCDay() + 6) % 7);
+            start.setUTCHours(8, 17, 0, 0);
+            if (now < start) start.setUTCDate(start.getUTCDate() - 7);
+            const params = { ...context.repo, workflow_id: 'refresh-fareharbor-ratings.yml',
+              branch: 'main', status: 'success', created: '>=' + start.toISOString(), per_page: 100 };
+            try {
+              const { data } = await github.rest.actions.listWorkflowRuns(params);
+              for (const run of data.workflow_runs) {
+                if (run.id === context.runId || run.head_branch !== 'main' ||
+                    !['schedule', 'push', 'workflow_dispatch'].includes(run.event) ||
+                    run.conclusion !== 'success' || new Date(run.created_at) < start) continue;
+                const { data: result } = await github.rest.actions.listJobsForWorkflowRun({
+                  ...context.repo, run_id: run.id, filter: 'latest', per_page: 100
+                });
+                const succeeded = name => result.jobs.some(job =>
+                  job.name === name && job.status === 'completed' && job.conclusion === 'success');
+                // A green guard-only/PR run is NOT evidence of a completed refresh.
+                if (succeeded('parity') && succeeded('refresh') && succeeded('verify-deployment')) {
+                  core.info('Weekly refresh and deployment already verified: run ' + run.id);
+                  core.setOutput('should_run', 'false');
+                  return;
+                }
+              }
+            } catch (error) {
+              // If run history cannot be read, refresh rather than silently miss the week.
+              core.warning('Cannot verify weekly completion; running recovery: ' + error.message);
+            }
+            core.info('No verified production refresh since ' + start.toISOString() + '; refreshing.');
+            core.setOutput('should_run', 'true');
+
   parity:
+    needs: guard
+    if: needs.guard.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -44,11 +106,14 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     permissions:
       contents: write
-    concurrency: fareharbor-rating-refresh
+    outputs:
+      snapshot_commit: ${{ steps.publish.outputs.snapshot_commit }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
@@ -58,16 +123,19 @@ jobs:
         run: npx tsx scripts/refresh-fareharbor-ratings.ts
       - name: Compare supplier data with Engine6 and Product schema
         run: npx tsx scripts/check-fareharbor-rating-parity.ts fareharbor-rating-report.json
-      - uses: actions/upload-artifact@v4
+      - name: Upload refresh report
+        uses: actions/upload-artifact@v4
         if: always()
         with:
           name: fareharbor-rating-report
           path: fareharbor-rating-report.json
-          if-no-files-found: warn
+          if-no-files-found: error
       - name: Publish changed website ratings only
+        id: publish
         run: |
           if git diff --quiet -- data/fareharbor-ratings.json; then
             echo "No rating changes"
+            echo "snapshot_commit=$(git log -1 --format=%H -- data/fareharbor-ratings.json)" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -75,3 +143,44 @@ jobs:
           git add data/fareharbor-ratings.json
           git commit -m "Refresh Engine6 FareHarbor ratings"
           git push origin HEAD:main
+          echo "snapshot_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  verify-deployment:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      statuses: read
+    steps:
+      - name: Require successful Vercel deployment of ratings snapshot
+        uses: actions/github-script@v7
+        env:
+          SNAPSHOT_COMMIT: ${{ needs.refresh.outputs.snapshot_commit }}
+        with:
+          script: |
+            const ref = process.env.SNAPSHOT_COMMIT;
+            if (!/^[a-f0-9]{40}$/.test(ref || '')) {
+              core.setFailed('Missing rating snapshot commit; weekly refresh not verified.');
+              return;
+            }
+            // The previous deployment took about 21 minutes; allow a full half hour.
+            for (let i = 0; i < 60; i++) {
+              try {
+                const { data } = await github.rest.repos.getCombinedStatusForRef({ ...context.repo, ref });
+                const status = data.statuses.find(s => s.context === 'Vercel');
+                if (status?.state === 'success') {
+                  core.info('Vercel deployed rating snapshot ' + ref + ': ' + status.target_url);
+                  return;
+                }
+                if (status && ['failure', 'error'].includes(status.state)) {
+                  core.setFailed('Vercel deployment failed for ' + ref + ': ' + status.target_url);
+                  return;
+                }
+                core.info('Waiting for deployment of ' + ref + ' (' + (status?.state || 'not reported') + ')');
+              } catch (error) {
+                core.warning('Unable to read deployment status yet: ' + error.message);
+              }
+              if (i < 59) await new Promise(resolve => setTimeout(resolve, 30000));
+            }
+            core.setFailed('No successful Vercel deployment verified for ' + ref);
